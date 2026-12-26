@@ -9,3 +9,6 @@ Each exposes form value through ElementInternals, native input interaction and r
 - Stage Door Disclosure: open boolean; value string true/false, defaults closed; slot for actual details.
 - Seat Row Stepper: integer count 0–6, defaults 2; input and native +/- buttons.
 - Programme Bookmark: boolean checked, string true/false, defaults unbookmarked.
+- Spotlight Focus Dial: integer 0–100, defaults 50, controls actual CSS blur.
+- Stage Call Hold: nonnegative real call count, defaults 0, 750ms uninterrupted hold/release, canceled gestures ignored.
+- Programme Tabs: cast/acts/notes, defaults cast; named slots and Arrow/Home/End navigation.
