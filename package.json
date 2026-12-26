@@ -1,0 +1,38 @@
+{
+  "name": "@brajesh31-dev/velvet-stage-controls",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Single-file theatre-inspired UI controls",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/velvet-stage-controls.git"
+  },
+  "exports": {
+    "./stage-curtain-switch": "./controls/stage-curtain-switch.js",
+    "./stage-spotlight-range": "./controls/stage-spotlight-range.js",
+    "./stage-ticket-punch": "./controls/stage-ticket-punch.js"
+  },
+  "files": [
+    "controls",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "docs",
+    "catalog.js",
+    "index.html",
+    "demo.html",
+    "gallery.css",
+    "gallery.js",
+    "LLM.txt"
+  ],
+  "scripts": {
+    "check": "node tests/check.mjs",
+    "test": "node tests/browser.mjs",
+    "pack:local": "node scripts/pack-local.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2"
+  }
+}
