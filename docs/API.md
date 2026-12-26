@@ -21,3 +21,6 @@ Each exposes form value through ElementInternals, native input interaction and r
 - Intermission Timer: integer 1–600 seconds, defaults 60; remaining and running getters, completion event.
 - Programme Search: query up to 80 chars, records and filtered getters, setter for local string records.
 - Fly Lock Confirm: boolean locked and string true/false, local interaction only.
+- Cast Bill Sort: billing/name/reverse, order getter returns actual stable list, defaults billing.
+- Stage Mark Alignment: left/center/right, defaults center; actual CSS text-align on slot.
+- Matinee Date: valid ISO date or empty string, weekday in UTC; default 2026-12-26.
