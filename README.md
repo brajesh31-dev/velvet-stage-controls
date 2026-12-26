@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/velvet-stage-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-15 of 71 planned controls. This number describes the source catalog, not release status.
+18 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -24,6 +24,9 @@
 | 13 | [Act Timeline Scrubber](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-act-scrubber) | Scrub exact seconds on the local timeline; the corresponding illustrated act renders. |
 | 14 | [Gel Colour Wheel](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-gel-wheel) | Selectable original stage filters rotate into the spotlight and change the actual beam colour. |
 | 15 | [Cue Undo](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-cue-undo) | Move backward and forward through genuine local cue history and exact cue IDs. |
+| 16 | [Chandelier Dimmer](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-chandelier-dimmer) | Native brightness controls the actual theatre chandelier flames and glow. |
+| 17 | [Seat Zone Selector](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-seat-zone) | Native zone selection highlights one actual illustrated seat bank. |
+| 18 | [Ticket Quantity Split](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-ticket-split) | Moves eight indexed tickets across adult and child with a conserved total. |
 
 ## Use
 Download one module from its standalone demo, load it with `type="module"` and embed its custom element in a form. No build tools or external runtime assets.
