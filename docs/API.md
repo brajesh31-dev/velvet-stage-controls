@@ -15,3 +15,6 @@ Each exposes form value through ElementInternals, native input interaction and r
 - Act Timeline Scrubber: integer 0–120 seconds, Act I before 50, Intermission through 69 and Act II from 70.
 - Gel Colour Wheel: amber/rose/ice/lavender, color getter returns corresponding hex.
 - Cue Undo: index 0–3, actual cue ID house/curtain/spotlight/finale, bounded undo/redo.
+- Chandelier Dimmer: integer brightness 0–100, defaults 65, actual candle glow opacity.
+- Seat Zone: stalls/circle/balcony; defaults stalls; native radio semantics.
+- Ticket Split: JSON adult/child nonnegative integer quantities sum to 8; default 4/4.
