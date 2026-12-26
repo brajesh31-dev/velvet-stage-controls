@@ -19,3 +19,6 @@ Umbrella: `npm install @brajesh31-dev/velvet-stage-controls`.
 | Stage Door Disclosure | `npm install @brajesh31-dev/stage-door-disclosure` | `<stage-door-disclosure>` |
 | Seat Row Stepper | `npm install @brajesh31-dev/stage-seat-stepper` | `<stage-seat-stepper>` |
 | Programme Bookmark | `npm install @brajesh31-dev/stage-programme-bookmark` | `<stage-programme-bookmark>` |
+| Spotlight Focus Dial | `npm install @brajesh31-dev/stage-focus-dial` | `<stage-focus-dial>` |
+| Stage Call Hold | `npm install @brajesh31-dev/stage-call-hold` | `<stage-call-hold>` |
+| Programme Tabs | `npm install @brajesh31-dev/stage-programme-tabs` | `<stage-programme-tabs>` |
