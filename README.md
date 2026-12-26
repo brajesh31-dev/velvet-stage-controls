@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/velvet-stage-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-42 of 71 planned controls. This number describes the source catalog, not release status.
+45 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -51,6 +51,9 @@
 | 40 | [Programme Pagination](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-programme-page) | Native previous/next buttons turn actual local programme pages. |
 | 41 | [Stage Volume](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-volume-fader) | Exact numeric gain and mute setting; illustrated fader and level, no sound playback. |
 | 42 | [Door Notice](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-door-notice) | Dismiss or restore a genuine supplied local notice with retracting sign. |
+| 43 | [Stage Spacing](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-spacing) | Actual CSS spacing between three slotted stage marks. |
+| 44 | [Cue Interval](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-cue-interval) | Constrained start and end controls establish an exact local timing interval. |
+| 45 | [Curtain Speed](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-curtain-speed) | Select actual CSS duration for the reversible stage curtain preview. |
 
 ## Use
 Download one module from its standalone demo, load it with `type="module"` and embed its custom element in a form. No build tools or external runtime assets.
