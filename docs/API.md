@@ -39,3 +39,6 @@ Each exposes form value through ElementInternals, native input interaction and r
 - Cue JSON Validator: 1–100 unique named cue objects, integer second 0–86400, valid/error/records getters and actual validity.
 - Programme Accordion: empty/synopsis/cast/credits; actual slotted panel disclosure, one open at a time.
 - Prop Inventory Filter: all/lighting/costume/scenery; records setter and filtered getter.
+- Programme Pagination: one-based bounded index, pages setter, current getter, defaults first.
+- Stage Volume: gain 0–100 plus muted boolean, effective getter preserves stored gain if muted. No audio playback or equipment connection.
+- Door Notice: local dismissed boolean and user supplied notice text, reversible restore.
