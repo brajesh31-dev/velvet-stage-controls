@@ -24,3 +24,6 @@ Each exposes form value through ElementInternals, native input interaction and r
 - Cast Bill Sort: billing/name/reverse, order getter returns actual stable list, defaults billing.
 - Stage Mark Alignment: left/center/right, defaults center; actual CSS text-align on slot.
 - Matinee Date: valid ISO date or empty string, weekday in UTC; default 2026-12-26.
+- Cue Tag Rack: normalized unique strings, JSON array, at most eight tags.
+- Prop File Intake: File getter/setter, submits actual File or empty string, no upload.
+- Performance Export: csv/json formats; records setter and serialize(), local Blob download; formula-prefix defense.
