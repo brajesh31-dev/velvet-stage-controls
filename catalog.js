@@ -23,5 +23,8 @@ export const ITEMS=[
 {"slug": "stage-fly-lock", "tag": "stage-fly-lock", "title": "Fly Lock Confirm", "description": "Explicit local confirmation seats a latch and can be revoked; no equipment connection."},
 {"slug": "stage-cast-sort", "tag": "stage-cast-sort", "title": "Cast Bill Sort", "description": "Stable actual sorting of cast names by billing or alphabet with reversible animated cards."},
 {"slug": "stage-mark-alignment", "tag": "stage-mark-alignment", "title": "Stage Mark Alignment", "description": "Move the stage mark and apply actual text alignment to slotted content."},
-{"slug": "stage-matinee-date", "tag": "stage-matinee-date", "title": "Matinee Date", "description": "Native date updates an actual calendar date and accurate weekday on the poster."}
+{"slug": "stage-matinee-date", "tag": "stage-matinee-date", "title": "Matinee Date", "description": "Native date updates an actual calendar date and accurate weekday on the poster."},
+{"slug": "stage-cue-tag-rack", "tag": "stage-cue-tag-rack", "title": "Cue Tag Rack", "description": "Hanging cue tags normalize and retain actual local state; add and remove distinctly."},
+{"slug": "stage-prop-file", "tag": "stage-prop-file", "title": "Prop File Intake", "description": "Select and clear a genuine local File; valid form File, never uploads."},
+{"slug": "stage-performance-export", "tag": "stage-performance-export", "title": "Performance Export", "description": "Actual exact CSV and JSON Blob downloads; printing sheet follows the chosen format."}
 ];
