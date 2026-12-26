@@ -22,3 +22,6 @@ Umbrella: `npm install @brajesh31-dev/velvet-stage-controls`.
 | Spotlight Focus Dial | `npm install @brajesh31-dev/stage-focus-dial` | `<stage-focus-dial>` |
 | Stage Call Hold | `npm install @brajesh31-dev/stage-call-hold` | `<stage-call-hold>` |
 | Programme Tabs | `npm install @brajesh31-dev/stage-programme-tabs` | `<stage-programme-tabs>` |
+| Act Timeline Scrubber | `npm install @brajesh31-dev/stage-act-scrubber` | `<stage-act-scrubber>` |
+| Gel Colour Wheel | `npm install @brajesh31-dev/stage-gel-wheel` | `<stage-gel-wheel>` |
+| Cue Undo | `npm install @brajesh31-dev/stage-cue-undo` | `<stage-cue-undo>` |
