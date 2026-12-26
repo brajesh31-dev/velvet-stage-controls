@@ -28,3 +28,6 @@ Umbrella: `npm install @brajesh31-dev/velvet-stage-controls`.
 | Chandelier Dimmer | `npm install @brajesh31-dev/stage-chandelier-dimmer` | `<stage-chandelier-dimmer>` |
 | Seat Zone Selector | `npm install @brajesh31-dev/stage-seat-zone` | `<stage-seat-zone>` |
 | Ticket Quantity Split | `npm install @brajesh31-dev/stage-ticket-split` | `<stage-ticket-split>` |
+| Intermission Timer | `npm install @brajesh31-dev/stage-intermission-timer` | `<stage-intermission-timer>` |
+| Programme Search | `npm install @brajesh31-dev/stage-programme-search` | `<stage-programme-search>` |
+| Fly Lock Confirm | `npm install @brajesh31-dev/stage-fly-lock` | `<stage-fly-lock>` |
