@@ -17,5 +17,8 @@ export const ITEMS=[
 {"slug": "stage-cue-undo", "tag": "stage-cue-undo", "title": "Cue Undo", "description": "Move backward and forward through genuine local cue history and exact cue IDs."},
 {"slug": "stage-chandelier-dimmer", "tag": "stage-chandelier-dimmer", "title": "Chandelier Dimmer", "description": "Native brightness controls the actual theatre chandelier flames and glow."},
 {"slug": "stage-seat-zone", "tag": "stage-seat-zone", "title": "Seat Zone Selector", "description": "Native zone selection highlights one actual illustrated seat bank."},
-{"slug": "stage-ticket-split", "tag": "stage-ticket-split", "title": "Ticket Quantity Split", "description": "Moves eight indexed tickets across adult and child with a conserved total."}
+{"slug": "stage-ticket-split", "tag": "stage-ticket-split", "title": "Ticket Quantity Split", "description": "Moves eight indexed tickets across adult and child with a conserved total."},
+{"slug": "stage-intermission-timer", "tag": "stage-intermission-timer", "title": "Intermission Timer", "description": "Actual monotonic countdown with pause, restart, progress and completion."},
+{"slug": "stage-programme-search", "tag": "stage-programme-search", "title": "Programme Search", "description": "Search actual local programme records, with first-match ribbon marker."},
+{"slug": "stage-fly-lock", "tag": "stage-fly-lock", "title": "Fly Lock Confirm", "description": "Explicit local confirmation seats a latch and can be revoked; no equipment connection."}
 ];
