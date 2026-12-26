@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/velvet-stage-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-60 of 71 planned controls. This number describes the source catalog, not release status.
+63 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -69,6 +69,9 @@
 | 58 | [Seat Price Calculator](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-seat-price) | Real integer-cent sample total using native tier and quantity controls. |
 | 59 | [Cue Allocation](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-cue-allocation) | Conserves twelve minutes as allocations to two rehearsal blocks. |
 | 60 | [Programme Breadcrumb](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-programme-breadcrumb) | Actual local ancestry selection with reversible next level and form route. |
+| 61 | [Theatre Link](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-theatre-link) | Validates a genuine HTTPS programme link, previews its host without opening. |
+| 62 | [Seat Reservation Review](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-seat-review) | Review real local seat zone and quantity; edits invalidate the snapshot, no reservation is transmitted. |
+| 63 | [Stage Note](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-note) | Live plain-text note on parchment with exact lines and character count. |
 
 ## Use
 Download one module from its standalone demo, load it with `type="module"` and embed its custom element in a form. No build tools or external runtime assets.
