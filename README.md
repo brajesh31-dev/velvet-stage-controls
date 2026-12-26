@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/velvet-stage-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-33 of 71 planned controls. This number describes the source catalog, not release status.
+36 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -42,6 +42,9 @@
 | 31 | [Scene Compare](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-scene-compare) | Native range clips original day and night scenery with one movable split. |
 | 32 | [Ticket Draft](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-ticket-draft) | Separate draft ticket inscription from the committed label; apply or discard. |
 | 33 | [Cast Group Select](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-cast-group) | Independent stage group selection with genuine tri-state select-all. |
+| 34 | [Dress Rating](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-dress-rating) | Exact native 1–5 rating raises individual theatre rosettes. |
+| 35 | [Seating Capacity](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-seating-capacity) | Eight distinct seat selectors enforce a maximum of five real selections. |
+| 36 | [Matinee Time](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-matinee-time) | Native HH:MM selection drives actual analog clock hand positions. |
 
 ## Use
 Download one module from its standalone demo, load it with `type="module"` and embed its custom element in a form. No build tools or external runtime assets.
