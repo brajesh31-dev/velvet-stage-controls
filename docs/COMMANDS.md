@@ -16,3 +16,6 @@ Umbrella: `npm install @brajesh31-dev/velvet-stage-controls`.
 | Fly Rope | `npm install @brajesh31-dev/stage-fly-rope` | `<stage-fly-rope>` |
 | Cue Segments | `npm install @brajesh31-dev/stage-cue-segments` | `<stage-cue-segments>` |
 | Footlight Bank | `npm install @brajesh31-dev/stage-footlight-bank` | `<stage-footlight-bank>` |
+| Stage Door Disclosure | `npm install @brajesh31-dev/stage-door-disclosure` | `<stage-door-disclosure>` |
+| Seat Row Stepper | `npm install @brajesh31-dev/stage-seat-stepper` | `<stage-seat-stepper>` |
+| Programme Bookmark | `npm install @brajesh31-dev/stage-programme-bookmark` | `<stage-programme-bookmark>` |
