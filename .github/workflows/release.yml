@@ -1,0 +1,111 @@
+name: Release Velvet Stage Controls
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: velvet-stage-release-v0.1.0
+  cancel-in-progress: false
+jobs:
+  release:
+    if: github.repository == 'brajesh31-dev/velvet-stage-controls' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Verify source, dependencies and all six browser configurations
+        run: |
+          set -euo pipefail
+          npm install --ignore-scripts --no-audit --no-fund
+          npm audit --audit-level=low
+          node tests/check.mjs
+          node -e "if(Object.keys(require('./package.json').exports).length!==71)process.exit(1)"
+          npx playwright install --with-deps --only-shell chromium
+          node tests/browser.mjs
+      - name: Build and actually install archives offline
+        run: |
+          set -euo pipefail
+          node scripts/pack-local.mjs "$RUNNER_TEMP/velvet-stage-release"
+          node scripts/verify-install.mjs "$RUNNER_TEMP/velvet-stage-release"
+          cd "$RUNNER_TEMP/velvet-stage-release"
+          sha256sum -c SHA256SUMS
+          test "$(find . -maxdepth 1 -name '*.tgz' | wc -l)" -eq 72
+      - name: Publish immutable GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/velvet-stage-release"
+          if gh release view v0.1.0 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release already exists; refusing to replace assets." >&2
+            exit 1
+          fi
+          gh release create v0.1.0 --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Velvet Stage Controls v0.1.0 · Every interaction takes the stage" --notes-file "$GITHUB_WORKSPACE/CHANGELOG.md" --latest ./*.tgz SHA256SUMS
+          gh release view v0.1.0 --repo "$GITHUB_REPOSITORY" --json tagName,isDraft,url,assets
+  github-packages:
+    needs: release
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - name: Verify downloaded release archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/velvet-stage-registry"
+          gh release download v0.1.0 --repo "$GITHUB_REPOSITORY" --dir "$RUNNER_TEMP/velvet-stage-registry"
+          cd "$RUNNER_TEMP/velvet-stage-registry"
+          sha256sum -c SHA256SUMS
+          test "$(find . -maxdepth 1 -name '*.tgz' | wc -l)" -eq 72
+      - name: Publish 71 component packages and umbrella to GitHub Packages only
+        env:
+          NODE_AUTH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          export NPM_CONFIG_USERCONFIG="$RUNNER_TEMP/velvet-stage-registry.npmrc"
+          printf '%s\n' 'registry=https://npm.pkg.github.com' '@brajesh31-dev:registry=https://npm.pkg.github.com' '//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}' > "$NPM_CONFIG_USERCONFIG"
+          cd "$RUNNER_TEMP/velvet-stage-registry"
+          for archive in *.tgz; do
+            manifest="$(tar -xOzf "$archive" package/package.json)"
+            name="$(node -e 'const p=JSON.parse(process.argv[1]);process.stdout.write(p.name);' "$manifest")"
+            version="$(node -e 'const p=JSON.parse(process.argv[1]);process.stdout.write(p.version);' "$manifest")"
+            case "$name" in @brajesh31-dev/stage-*|@brajesh31-dev/velvet-stage-controls) ;; *) echo "Unexpected package scope" >&2; exit 1 ;; esac
+            test "$version" = "0.1.0"
+            test "$(node -e 'const p=JSON.parse(process.argv[1]);process.stdout.write(p.publishConfig?.registry||"");' "$manifest")" = "https://npm.pkg.github.com"
+            integrity="$(node -e 'const f=require("fs"),c=require("crypto");process.stdout.write("sha512-"+c.createHash("sha512").update(f.readFileSync(process.argv[1])).digest("base64"))' "$archive")"
+            if existing="$(npm view "$name@$version" dist.integrity --registry=https://npm.pkg.github.com 2>"$RUNNER_TEMP/velvet-stage-registry-error")"; then
+              test "$existing" = "$integrity" || { echo "Existing version differs; refusing overwrite: $name" >&2; exit 1; }
+              echo "Verified existing $name@$version"
+            elif grep -q 'E404' "$RUNNER_TEMP/velvet-stage-registry-error"; then
+              npm publish "./$archive" --registry=https://npm.pkg.github.com --ignore-scripts
+              verified=false
+              for delay in 0 1 2 4 8; do
+                if [ "$delay" -gt 0 ]; then sleep "$delay"; fi
+                if existing="$(npm view "$name@$version" dist.integrity --registry=https://npm.pkg.github.com 2>"$RUNNER_TEMP/velvet-stage-registry-error")"; then
+                  test "$existing" = "$integrity" || { echo "Published version integrity differs: $name" >&2; exit 1; }
+                  verified=true
+                  break
+                elif ! grep -q 'E404' "$RUNNER_TEMP/velvet-stage-registry-error"; then
+                  echo "Registry read failed after accepted publish; stopping: $name" >&2
+                  exit 1
+                fi
+              done
+              test "$verified" = true || { echo "Accepted publish not yet readable; do not republish: $name" >&2; exit 1; }
+              echo "Verified published $name@$version"
+            else
+              echo "Registry lookup failed for $name; not attempting publish." >&2
+              exit 1
+            fi
+          done
+          rm -f "$NPM_CONFIG_USERCONFIG"
+          echo "All 72 GitHub registry package versions verified."
