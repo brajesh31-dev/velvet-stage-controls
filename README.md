@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/velvet-stage-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-66 of 71 planned controls. This number describes the source catalog, not release status.
+69 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -75,6 +75,9 @@
 | 64 | [Programme File Preview](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-programme-image) | Select a genuine local image and display it using a revocable object URL, no upload. |
 | 65 | [Curtain Stop Position](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-curtain-stop) | Native closed, half-open and open choices drive reversible curtain positions. |
 | 66 | [Cast Initials](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-cast-initials) | Real typed name on a call card and a computed plain-text monogram. |
+| 67 | [Prop Transfer](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-prop-transfer) | Move actual named props between storage and stage; conserved inventory. |
+| 68 | [Cue CSV Import](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-cue-csv) | Validate real local CSV with quoted names and unique cue IDs; no upload. |
+| 69 | [Stage Review](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-review) | Review actual local cue and intensity; editing invalidates the snapshot. |
 
 ## Use
 Download one module from its standalone demo, load it with `type="module"` and embed its custom element in a form. No build tools or external runtime assets.
