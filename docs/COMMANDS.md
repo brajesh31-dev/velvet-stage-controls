@@ -70,3 +70,6 @@ Umbrella: `npm install @brajesh31-dev/velvet-stage-controls`.
 | Seat Price Calculator | `npm install @brajesh31-dev/stage-seat-price` | `<stage-seat-price>` |
 | Cue Allocation | `npm install @brajesh31-dev/stage-cue-allocation` | `<stage-cue-allocation>` |
 | Programme Breadcrumb | `npm install @brajesh31-dev/stage-programme-breadcrumb` | `<stage-programme-breadcrumb>` |
+| Theatre Link | `npm install @brajesh31-dev/stage-theatre-link` | `<stage-theatre-link>` |
+| Seat Reservation Review | `npm install @brajesh31-dev/stage-seat-review` | `<stage-seat-review>` |
+| Stage Note | `npm install @brajesh31-dev/stage-note` | `<stage-note>` |
