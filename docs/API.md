@@ -33,3 +33,6 @@ Each exposes form value through ElementInternals, native input interaction and r
 - Scene Compare: integer native reveal 0–100; defaults 50, actual CSS clip.
 - Ticket Draft: committed label 0–48 characters, independent draft property; submit only applied value.
 - Cast Group Select: JSON subset in canonical cast/crew/orchestra order, defaults cast; genuine mixed select-all.
+- Dress Rating: native integer 1–5, defaults 3, exact selected count.
+- Seating Capacity: sorted unique seat indices 0–7, maximum five selections; defaults [0,1].
+- Matinee Time: native HH:MM or empty, minutes getter; defaults 14:30.
