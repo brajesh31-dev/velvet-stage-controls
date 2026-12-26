@@ -79,3 +79,5 @@ Umbrella: `npm install @brajesh31-dev/velvet-stage-controls`.
 | Prop Transfer | `npm install @brajesh31-dev/stage-prop-transfer` | `<stage-prop-transfer>` |
 | Cue CSV Import | `npm install @brajesh31-dev/stage-cue-csv` | `<stage-cue-csv>` |
 | Stage Review | `npm install @brajesh31-dev/stage-review` | `<stage-review>` |
+| Ticket Print Preview | `npm install @brajesh31-dev/stage-ticket-print` | `<stage-ticket-print>` |
+| Final Bow | `npm install @brajesh31-dev/stage-final-bow` | `<stage-final-bow>` |
