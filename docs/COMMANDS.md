@@ -55,3 +55,6 @@ Umbrella: `npm install @brajesh31-dev/velvet-stage-controls`.
 | Stage Spacing | `npm install @brajesh31-dev/stage-spacing` | `<stage-spacing>` |
 | Cue Interval | `npm install @brajesh31-dev/stage-cue-interval` | `<stage-cue-interval>` |
 | Curtain Speed | `npm install @brajesh31-dev/stage-curtain-speed` | `<stage-curtain-speed>` |
+| Costume Colour | `npm install @brajesh31-dev/stage-costume-colour` | `<stage-costume-colour>` |
+| Cue Contrast | `npm install @brajesh31-dev/stage-cue-contrast` | `<stage-cue-contrast>` |
+| Followspot Angle | `npm install @brajesh31-dev/stage-followspot-angle` | `<stage-followspot-angle>` |
