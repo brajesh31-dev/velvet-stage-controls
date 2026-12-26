@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/velvet-stage-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-6 of 71 planned controls. This number describes the source catalog, not release status.
+9 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -15,6 +15,9 @@
 | 4 | [Fly Rope](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-fly-rope) | Native height range lifts scenery and lowers its opposing counterweight. |
 | 5 | [Cue Segments](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-cue-segments) | Select the exact standby, ready or go cue with a moving brass cue token. |
 | 6 | [Footlight Bank](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-footlight-bank) | Three independent native checkboxes light individual stage beams and submit a three-bit state. |
+| 7 | [Stage Door Disclosure](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-door-disclosure) | Slide backstage doors to show or hide actual slotted details; Escape closes the door. |
+| 8 | [Seat Row Stepper](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-seat-stepper) | Native bounded quantity unfolds the exact number of theatre seats. |
+| 9 | [Programme Bookmark](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-programme-bookmark) | Native bookmark threads or retracts a ribbon in an original illustrated programme. |
 
 ## Use
 Download one module from its standalone demo, load it with `type="module"` and embed its custom element in a form. No build tools or external runtime assets.
