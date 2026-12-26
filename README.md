@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/velvet-stage-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-9 of 71 planned controls. This number describes the source catalog, not release status.
+12 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -18,6 +18,9 @@
 | 7 | [Stage Door Disclosure](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-door-disclosure) | Slide backstage doors to show or hide actual slotted details; Escape closes the door. |
 | 8 | [Seat Row Stepper](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-seat-stepper) | Native bounded quantity unfolds the exact number of theatre seats. |
 | 9 | [Programme Bookmark](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-programme-bookmark) | Native bookmark threads or retracts a ribbon in an original illustrated programme. |
+| 10 | [Spotlight Focus Dial](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-focus-dial) | A native focus percentage rotates the brass dial and changes real optical blur. |
+| 11 | [Stage Call Hold](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-call-hold) | Hold the plunger for 750ms then release to commit one real local cue count. |
+| 12 | [Programme Tabs](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-programme-tabs) | Accessible tabs select real slotted programme sections with sliding brass marker. |
 
 ## Use
 Download one module from its standalone demo, load it with `type="module"` and embed its custom element in a form. No build tools or external runtime assets.
