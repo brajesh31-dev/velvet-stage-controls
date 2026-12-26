@@ -67,3 +67,6 @@ Umbrella: `npm install @brajesh31-dev/velvet-stage-controls`.
 | Cue Priority | `npm install @brajesh31-dev/stage-cue-priority` | `<stage-cue-priority>` |
 | Stage Checklist | `npm install @brajesh31-dev/stage-checklist` | `<stage-checklist>` |
 | Prop Quantity | `npm install @brajesh31-dev/stage-prop-quantity` | `<stage-prop-quantity>` |
+| Seat Price Calculator | `npm install @brajesh31-dev/stage-seat-price` | `<stage-seat-price>` |
+| Cue Allocation | `npm install @brajesh31-dev/stage-cue-allocation` | `<stage-cue-allocation>` |
+| Programme Breadcrumb | `npm install @brajesh31-dev/stage-programme-breadcrumb` | `<stage-programme-breadcrumb>` |
