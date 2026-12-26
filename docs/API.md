@@ -63,3 +63,6 @@ Each exposes form value through ElementInternals, native input interaction and r
 - Theatre Link: raw optional text (empty allowed), valid and normalized HTTPS URL getters; rejects non-HTTPS and userinfo, never opens a link automatically.
 - Seat Reservation Review: zone, quantity 1–8, reviewed flag invalidated by edits; local form data only.
 - Stage Note: local 0–180 characters and exact lines getter, textContent rendering.
+- Programme File Preview: local File selection, 20 MiB cap, png/jpeg/webp/gif image types, loaded getter, object URL revoked on clear/disconnect.
+- Curtain Stop Position: closed/half/open, percentage getter 0/50/100, local display only.
+- Cast Initials: plain-text name max 80 characters, initials getter takes first two words.
