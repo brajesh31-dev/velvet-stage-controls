@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/velvet-stage-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-48 of 71 planned controls. This number describes the source catalog, not release status.
+51 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -57,6 +57,9 @@
 | 46 | [Costume Colour](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-costume-colour) | Native hex colour sets actual costume fabric and swatch. |
 | 47 | [Cue Contrast](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-cue-contrast) | Actual relative luminance computes the text/background contrast ratio. |
 | 48 | [Followspot Angle](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-followspot-angle) | Native selected degree rotates the illustrated lamp and actual beam. |
+| 49 | [Prop Pair Selector](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-prop-pair) | Select two unique prop IDs; choosing an occupied prop atomically swaps them. |
+| 50 | [Curtain Scrim Opacity](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-scrim-opacity) | Actual gauze opacity reveals a single underlying illustrated stage view. |
+| 51 | [Matinee Reminder Choice](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-reminder-choice) | Real local preference for a reminder lead time; does not schedule notifications. |
 
 ## Use
 Download one module from its standalone demo, load it with `type="module"` and embed its custom element in a form. No build tools or external runtime assets.
