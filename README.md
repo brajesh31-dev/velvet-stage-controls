@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/velvet-stage-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-24 of 71 planned controls. This number describes the source catalog, not release status.
+27 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -33,6 +33,9 @@
 | 22 | [Cast Bill Sort](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-cast-sort) | Stable actual sorting of cast names by billing or alphabet with reversible animated cards. |
 | 23 | [Stage Mark Alignment](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-mark-alignment) | Move the stage mark and apply actual text alignment to slotted content. |
 | 24 | [Matinee Date](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-matinee-date) | Native date updates an actual calendar date and accurate weekday on the poster. |
+| 25 | [Cue Tag Rack](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-cue-tag-rack) | Hanging cue tags normalize and retain actual local state; add and remove distinctly. |
+| 26 | [Prop File Intake](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-prop-file) | Select and clear a genuine local File; valid form File, never uploads. |
+| 27 | [Performance Export](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-performance-export) | Actual exact CSV and JSON Blob downloads; printing sheet follows the chosen format. |
 
 ## Use
 Download one module from its standalone demo, load it with `type="module"` and embed its custom element in a form. No build tools or external runtime assets.
