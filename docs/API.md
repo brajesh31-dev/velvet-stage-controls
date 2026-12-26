@@ -60,3 +60,6 @@ Each exposes form value through ElementInternals, native input interaction and r
 - Seat Price: genuine sample cents total using stalls/circle/balcony and quantity 1–10; no booking, payment or live price.
 - Cue Allocation: exact conserved JSON {lighting,blocking} integers sum to 12.
 - Programme Breadcrumb: actual local slash-separated path with bounded depth.
+- Theatre Link: raw optional text (empty allowed), valid and normalized HTTPS URL getters; rejects non-HTTPS and userinfo, never opens a link automatically.
+- Seat Reservation Review: zone, quantity 1–8, reviewed flag invalidated by edits; local form data only.
+- Stage Note: local 0–180 characters and exact lines getter, textContent rendering.
