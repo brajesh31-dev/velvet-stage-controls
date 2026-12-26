@@ -61,3 +61,6 @@ Umbrella: `npm install @brajesh31-dev/velvet-stage-controls`.
 | Prop Pair Selector | `npm install @brajesh31-dev/stage-prop-pair` | `<stage-prop-pair>` |
 | Curtain Scrim Opacity | `npm install @brajesh31-dev/stage-scrim-opacity` | `<stage-scrim-opacity>` |
 | Matinee Reminder Choice | `npm install @brajesh31-dev/stage-reminder-choice` | `<stage-reminder-choice>` |
+| Cue Stopwatch | `npm install @brajesh31-dev/stage-cue-stopwatch` | `<stage-cue-stopwatch>` |
+| Wardrobe Size | `npm install @brajesh31-dev/stage-wardrobe-size` | `<stage-wardrobe-size>` |
+| Dressing Room Privacy | `npm install @brajesh31-dev/stage-dressing-privacy` | `<stage-dressing-privacy>` |
