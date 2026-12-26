@@ -20,5 +20,8 @@ export const ITEMS=[
 {"slug": "stage-ticket-split", "tag": "stage-ticket-split", "title": "Ticket Quantity Split", "description": "Moves eight indexed tickets across adult and child with a conserved total."},
 {"slug": "stage-intermission-timer", "tag": "stage-intermission-timer", "title": "Intermission Timer", "description": "Actual monotonic countdown with pause, restart, progress and completion."},
 {"slug": "stage-programme-search", "tag": "stage-programme-search", "title": "Programme Search", "description": "Search actual local programme records, with first-match ribbon marker."},
-{"slug": "stage-fly-lock", "tag": "stage-fly-lock", "title": "Fly Lock Confirm", "description": "Explicit local confirmation seats a latch and can be revoked; no equipment connection."}
+{"slug": "stage-fly-lock", "tag": "stage-fly-lock", "title": "Fly Lock Confirm", "description": "Explicit local confirmation seats a latch and can be revoked; no equipment connection."},
+{"slug": "stage-cast-sort", "tag": "stage-cast-sort", "title": "Cast Bill Sort", "description": "Stable actual sorting of cast names by billing or alphabet with reversible animated cards."},
+{"slug": "stage-mark-alignment", "tag": "stage-mark-alignment", "title": "Stage Mark Alignment", "description": "Move the stage mark and apply actual text alignment to slotted content."},
+{"slug": "stage-matinee-date", "tag": "stage-matinee-date", "title": "Matinee Date", "description": "Native date updates an actual calendar date and accurate weekday on the poster."}
 ];
