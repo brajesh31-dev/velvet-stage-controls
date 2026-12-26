@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/velvet-stage-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-30 of 71 planned controls. This number describes the source catalog, not release status.
+33 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -39,6 +39,9 @@
 | 28 | [Stage Cue Reorder](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-cue-reorder) | Move actual call-sheet cards up or down; exact order is retained and submitted. |
 | 29 | [Programme Copy](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-programme-copy) | Copies the exact supplied text to the clipboard and stamps success only after copying. |
 | 30 | [Rehearsal Progress](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-rehearsal-progress) | Actual supplied percentage is represented by native progress and a bank of cue lights. |
+| 31 | [Scene Compare](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-scene-compare) | Native range clips original day and night scenery with one movable split. |
+| 32 | [Ticket Draft](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-ticket-draft) | Separate draft ticket inscription from the committed label; apply or discard. |
+| 33 | [Cast Group Select](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-cast-group) | Independent stage group selection with genuine tri-state select-all. |
 
 ## Use
 Download one module from its standalone demo, load it with `type="module"` and embed its custom element in a form. No build tools or external runtime assets.
