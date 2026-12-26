@@ -50,5 +50,8 @@ export const ITEMS=[
 {"slug": "stage-followspot-angle", "tag": "stage-followspot-angle", "title": "Followspot Angle", "description": "Native selected degree rotates the illustrated lamp and actual beam."},
 {"slug": "stage-prop-pair", "tag": "stage-prop-pair", "title": "Prop Pair Selector", "description": "Select two unique prop IDs; choosing an occupied prop atomically swaps them."},
 {"slug": "stage-scrim-opacity", "tag": "stage-scrim-opacity", "title": "Curtain Scrim Opacity", "description": "Actual gauze opacity reveals a single underlying illustrated stage view."},
-{"slug": "stage-reminder-choice", "tag": "stage-reminder-choice", "title": "Matinee Reminder Choice", "description": "Real local preference for a reminder lead time; does not schedule notifications."}
+{"slug": "stage-reminder-choice", "tag": "stage-reminder-choice", "title": "Matinee Reminder Choice", "description": "Real local preference for a reminder lead time; does not schedule notifications."},
+{"slug": "stage-cue-stopwatch", "tag": "stage-cue-stopwatch", "title": "Cue Stopwatch", "description": "Real monotonic elapsed milliseconds, start/pause, local lap snapshots, reset."},
+{"slug": "stage-wardrobe-size", "tag": "stage-wardrobe-size", "title": "Wardrobe Size", "description": "Native size choice changes the illustrative costume width and measuring tape."},
+{"slug": "stage-dressing-privacy", "tag": "stage-dressing-privacy", "title": "Dressing Room Privacy", "description": "Native local privacy preference moves a door bolt; no real lock or access control."}
 ];
