@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/velvet-stage-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-27 of 71 planned controls. This number describes the source catalog, not release status.
+30 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -36,6 +36,9 @@
 | 25 | [Cue Tag Rack](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-cue-tag-rack) | Hanging cue tags normalize and retain actual local state; add and remove distinctly. |
 | 26 | [Prop File Intake](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-prop-file) | Select and clear a genuine local File; valid form File, never uploads. |
 | 27 | [Performance Export](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-performance-export) | Actual exact CSV and JSON Blob downloads; printing sheet follows the chosen format. |
+| 28 | [Stage Cue Reorder](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-cue-reorder) | Move actual call-sheet cards up or down; exact order is retained and submitted. |
+| 29 | [Programme Copy](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-programme-copy) | Copies the exact supplied text to the clipboard and stamps success only after copying. |
+| 30 | [Rehearsal Progress](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-rehearsal-progress) | Actual supplied percentage is represented by native progress and a bank of cue lights. |
 
 ## Use
 Download one module from its standalone demo, load it with `type="module"` and embed its custom element in a form. No build tools or external runtime assets.
