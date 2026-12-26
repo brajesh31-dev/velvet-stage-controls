@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/velvet-stage-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-21 of 71 planned controls. This number describes the source catalog, not release status.
+24 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -30,6 +30,9 @@
 | 19 | [Intermission Timer](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-intermission-timer) | Actual monotonic countdown with pause, restart, progress and completion. |
 | 20 | [Programme Search](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-programme-search) | Search actual local programme records, with first-match ribbon marker. |
 | 21 | [Fly Lock Confirm](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-fly-lock) | Explicit local confirmation seats a latch and can be revoked; no equipment connection. |
+| 22 | [Cast Bill Sort](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-cast-sort) | Stable actual sorting of cast names by billing or alphabet with reversible animated cards. |
+| 23 | [Stage Mark Alignment](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-mark-alignment) | Move the stage mark and apply actual text alignment to slotted content. |
+| 24 | [Matinee Date](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-matinee-date) | Native date updates an actual calendar date and accurate weekday on the poster. |
 
 ## Use
 Download one module from its standalone demo, load it with `type="module"` and embed its custom element in a form. No build tools or external runtime assets.
