@@ -53,5 +53,8 @@ export const ITEMS=[
 {"slug": "stage-reminder-choice", "tag": "stage-reminder-choice", "title": "Matinee Reminder Choice", "description": "Real local preference for a reminder lead time; does not schedule notifications."},
 {"slug": "stage-cue-stopwatch", "tag": "stage-cue-stopwatch", "title": "Cue Stopwatch", "description": "Real monotonic elapsed milliseconds, start/pause, local lap snapshots, reset."},
 {"slug": "stage-wardrobe-size", "tag": "stage-wardrobe-size", "title": "Wardrobe Size", "description": "Native size choice changes the illustrative costume width and measuring tape."},
-{"slug": "stage-dressing-privacy", "tag": "stage-dressing-privacy", "title": "Dressing Room Privacy", "description": "Native local privacy preference moves a door bolt; no real lock or access control."}
+{"slug": "stage-dressing-privacy", "tag": "stage-dressing-privacy", "title": "Dressing Room Privacy", "description": "Native local privacy preference moves a door bolt; no real lock or access control."},
+{"slug": "stage-cue-priority", "tag": "stage-cue-priority", "title": "Cue Priority", "description": "Native low, normal and high priority choices raise the actual illustrated call flag."},
+{"slug": "stage-checklist", "tag": "stage-checklist", "title": "Stage Checklist", "description": "Real ordered checklist prevents dependent completion and clears downstream states when reversed."},
+{"slug": "stage-prop-quantity", "tag": "stage-prop-quantity", "title": "Prop Quantity", "description": "Bounded native inventory quantity raises the exact number of local prop labels."}
 ];
