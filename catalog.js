@@ -8,5 +8,8 @@ export const ITEMS=[
 {"slug": "stage-footlight-bank", "tag": "stage-footlight-bank", "title": "Footlight Bank", "description": "Three independent native checkboxes light individual stage beams and submit a three-bit state."},
 {"slug": "stage-door-disclosure", "tag": "stage-door-disclosure", "title": "Stage Door Disclosure", "description": "Slide backstage doors to show or hide actual slotted details; Escape closes the door."},
 {"slug": "stage-seat-stepper", "tag": "stage-seat-stepper", "title": "Seat Row Stepper", "description": "Native bounded quantity unfolds the exact number of theatre seats."},
-{"slug": "stage-programme-bookmark", "tag": "stage-programme-bookmark", "title": "Programme Bookmark", "description": "Native bookmark threads or retracts a ribbon in an original illustrated programme."}
+{"slug": "stage-programme-bookmark", "tag": "stage-programme-bookmark", "title": "Programme Bookmark", "description": "Native bookmark threads or retracts a ribbon in an original illustrated programme."},
+{"slug": "stage-focus-dial", "tag": "stage-focus-dial", "title": "Spotlight Focus Dial", "description": "A native focus percentage rotates the brass dial and changes real optical blur."},
+{"slug": "stage-call-hold", "tag": "stage-call-hold", "title": "Stage Call Hold", "description": "Hold the plunger for 750ms then release to commit one real local cue count."},
+{"slug": "stage-programme-tabs", "tag": "stage-programme-tabs", "title": "Programme Tabs", "description": "Accessible tabs select real slotted programme sections with sliding brass marker."}
 ];
