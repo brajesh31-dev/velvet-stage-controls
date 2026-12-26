@@ -29,5 +29,8 @@ export const ITEMS=[
 {"slug": "stage-performance-export", "tag": "stage-performance-export", "title": "Performance Export", "description": "Actual exact CSV and JSON Blob downloads; printing sheet follows the chosen format."},
 {"slug": "stage-cue-reorder", "tag": "stage-cue-reorder", "title": "Stage Cue Reorder", "description": "Move actual call-sheet cards up or down; exact order is retained and submitted."},
 {"slug": "stage-programme-copy", "tag": "stage-programme-copy", "title": "Programme Copy", "description": "Copies the exact supplied text to the clipboard and stamps success only after copying."},
-{"slug": "stage-rehearsal-progress", "tag": "stage-rehearsal-progress", "title": "Rehearsal Progress", "description": "Actual supplied percentage is represented by native progress and a bank of cue lights."}
+{"slug": "stage-rehearsal-progress", "tag": "stage-rehearsal-progress", "title": "Rehearsal Progress", "description": "Actual supplied percentage is represented by native progress and a bank of cue lights."},
+{"slug": "stage-scene-compare", "tag": "stage-scene-compare", "title": "Scene Compare", "description": "Native range clips original day and night scenery with one movable split."},
+{"slug": "stage-ticket-draft", "tag": "stage-ticket-draft", "title": "Ticket Draft", "description": "Separate draft ticket inscription from the committed label; apply or discard."},
+{"slug": "stage-cast-group", "tag": "stage-cast-group", "title": "Cast Group Select", "description": "Independent stage group selection with genuine tri-state select-all."}
 ];
