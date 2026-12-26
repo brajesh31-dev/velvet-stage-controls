@@ -41,5 +41,8 @@ export const ITEMS=[
 {"slug": "stage-prop-filter", "tag": "stage-prop-filter", "title": "Prop Inventory Filter", "description": "Actual local props filtered by category; exact results and form value."},
 {"slug": "stage-programme-page", "tag": "stage-programme-page", "title": "Programme Pagination", "description": "Native previous/next buttons turn actual local programme pages."},
 {"slug": "stage-volume-fader", "tag": "stage-volume-fader", "title": "Stage Volume", "description": "Exact numeric gain and mute setting; illustrated fader and level, no sound playback."},
-{"slug": "stage-door-notice", "tag": "stage-door-notice", "title": "Door Notice", "description": "Dismiss or restore a genuine supplied local notice with retracting sign."}
+{"slug": "stage-door-notice", "tag": "stage-door-notice", "title": "Door Notice", "description": "Dismiss or restore a genuine supplied local notice with retracting sign."},
+{"slug": "stage-spacing", "tag": "stage-spacing", "title": "Stage Spacing", "description": "Actual CSS spacing between three slotted stage marks."},
+{"slug": "stage-cue-interval", "tag": "stage-cue-interval", "title": "Cue Interval", "description": "Constrained start and end controls establish an exact local timing interval."},
+{"slug": "stage-curtain-speed", "tag": "stage-curtain-speed", "title": "Curtain Speed", "description": "Select actual CSS duration for the reversible stage curtain preview."}
 ];
