@@ -1,0 +1,33 @@
+name: Check single-file controls
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  static:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: npm run check
+  browser:
+    strategy:
+      fail-fast: false
+      matrix:
+        width: [930, 390, 320]
+        motion: [no-preference, reduce]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      STAGE_WIDTH: ${{ matrix.width }}
+      STAGE_MOTION: ${{ matrix.motion }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: npm install --ignore-scripts
+      - run: npx playwright install --with-deps --only-shell chromium
+      - run: npm test
