@@ -10,7 +10,10 @@ await new Promise(r=>server.listen(0,'127.0.0.1',r));const url='http://127.0.0.1
 const tests={
 'stage-curtain-switch':async(c)=>{let a=c.getByRole('switch',{name:'Curtain switch'});await a.check();assert.equal(await c.evaluate(e=>e.value),'true');assert.equal(await c.locator('output').textContent(),'OPEN · STAGE REVEALED');await a.uncheck();assert.equal(await c.evaluate(e=>e.value),'false')},
 'stage-spotlight-range':async(c)=>{let a=c.getByRole('slider',{name:'Spotlight aperture'});await a.press('End');assert.equal(await c.evaluate(e=>e.value),100);assert.equal(await c.locator('.bed').evaluate(e=>e.style.getPropertyValue('--beam')),'1');await a.press('Home');assert.equal(await c.evaluate(e=>e.value),0)},
-'stage-ticket-punch':async(c)=>{let a=c.getByRole('checkbox',{name:'Punch ticket'});await a.check();assert.equal(await c.evaluate(e=>e.value),'true');assert.equal(await c.locator('output').textContent(),'PUNCHED · ADMITTED');await a.uncheck();assert.equal(await c.evaluate(e=>e.value),'false')}
+'stage-ticket-punch':async(c)=>{let a=c.getByRole('checkbox',{name:'Punch ticket'});await a.check();assert.equal(await c.evaluate(e=>e.value),'true');assert.equal(await c.locator('output').textContent(),'PUNCHED · ADMITTED');await a.uncheck();assert.equal(await c.evaluate(e=>e.value),'false')},
+'stage-fly-rope':async(c)=>{let a=c.getByRole('slider',{name:'Fly scenery height'});await a.press('End');assert.equal(await c.evaluate(e=>e.value),100);assert.ok(parseFloat(await c.locator('.rig').evaluate(e=>e.style.getPropertyValue('--lift')))<-55);await a.press('Home');assert.equal(await c.evaluate(e=>e.value),0)},
+'stage-cue-segments':async(c)=>{await c.getByRole('radio',{name:'go',exact:true}).check();assert.equal(await c.evaluate(e=>e.value),'go');await c.getByRole('radio',{name:'ready',exact:true}).check();assert.equal(await c.evaluate(e=>e.value),'ready')},
+'stage-footlight-bank':async(c)=>{await c.getByRole('checkbox',{name:'Left footlight'}).check();await c.getByRole('checkbox',{name:'Right footlight'}).check();assert.equal(await c.evaluate(e=>e.value),'101');assert.deepEqual(await c.evaluate(e=>e.lights),['Left','Right']);await c.getByRole('checkbox',{name:'Left footlight'}).uncheck();assert.equal(await c.evaluate(e=>e.value),'001')}
 
 };
 
