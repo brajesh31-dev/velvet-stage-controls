@@ -14,5 +14,8 @@ export const ITEMS=[
 {"slug": "stage-programme-tabs", "tag": "stage-programme-tabs", "title": "Programme Tabs", "description": "Accessible tabs select real slotted programme sections with sliding brass marker."},
 {"slug": "stage-act-scrubber", "tag": "stage-act-scrubber", "title": "Act Timeline Scrubber", "description": "Scrub exact seconds on the local timeline; the corresponding illustrated act renders."},
 {"slug": "stage-gel-wheel", "tag": "stage-gel-wheel", "title": "Gel Colour Wheel", "description": "Selectable original stage filters rotate into the spotlight and change the actual beam colour."},
-{"slug": "stage-cue-undo", "tag": "stage-cue-undo", "title": "Cue Undo", "description": "Move backward and forward through genuine local cue history and exact cue IDs."}
+{"slug": "stage-cue-undo", "tag": "stage-cue-undo", "title": "Cue Undo", "description": "Move backward and forward through genuine local cue history and exact cue IDs."},
+{"slug": "stage-chandelier-dimmer", "tag": "stage-chandelier-dimmer", "title": "Chandelier Dimmer", "description": "Native brightness controls the actual theatre chandelier flames and glow."},
+{"slug": "stage-seat-zone", "tag": "stage-seat-zone", "title": "Seat Zone Selector", "description": "Native zone selection highlights one actual illustrated seat bank."},
+{"slug": "stage-ticket-split", "tag": "stage-ticket-split", "title": "Ticket Quantity Split", "description": "Moves eight indexed tickets across adult and child with a conserved total."}
 ];
