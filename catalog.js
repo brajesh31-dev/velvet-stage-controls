@@ -38,5 +38,8 @@ export const ITEMS=[
 {"slug": "stage-matinee-time", "tag": "stage-matinee-time", "title": "Matinee Time", "description": "Native HH:MM selection drives actual analog clock hand positions."},
 {"slug": "stage-cue-validator", "tag": "stage-cue-validator", "title": "Cue JSON Validator", "description": "Validates real structured cue records with unique names and integer seconds."},
 {"slug": "stage-programme-accordion", "tag": "stage-programme-accordion", "title": "Programme Accordion", "description": "Native accessible disclosure of three actual slotted sections; Escape closes."},
-{"slug": "stage-prop-filter", "tag": "stage-prop-filter", "title": "Prop Inventory Filter", "description": "Actual local props filtered by category; exact results and form value."}
+{"slug": "stage-prop-filter", "tag": "stage-prop-filter", "title": "Prop Inventory Filter", "description": "Actual local props filtered by category; exact results and form value."},
+{"slug": "stage-programme-page", "tag": "stage-programme-page", "title": "Programme Pagination", "description": "Native previous/next buttons turn actual local programme pages."},
+{"slug": "stage-volume-fader", "tag": "stage-volume-fader", "title": "Stage Volume", "description": "Exact numeric gain and mute setting; illustrated fader and level, no sound playback."},
+{"slug": "stage-door-notice", "tag": "stage-door-notice", "title": "Door Notice", "description": "Dismiss or restore a genuine supplied local notice with retracting sign."}
 ];
