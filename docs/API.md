@@ -30,3 +30,6 @@ Each exposes form value through ElementInternals, native input interaction and r
 - Cue Reorder: exact JSON permutation of House/Curtain/Spotlight/Finale.
 - Programme Copy: text 0–100, copied getter reflects successful clipboard write only.
 - Rehearsal Progress: bounded integer 0–100, defaults 40; actual native progress value.
+- Scene Compare: integer native reveal 0–100; defaults 50, actual CSS clip.
+- Ticket Draft: committed label 0–48 characters, independent draft property; submit only applied value.
+- Cast Group Select: JSON subset in canonical cast/crew/orchestra order, defaults cast; genuine mixed select-all.
