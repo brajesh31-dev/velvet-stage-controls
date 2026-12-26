@@ -47,5 +47,8 @@ export const ITEMS=[
 {"slug": "stage-curtain-speed", "tag": "stage-curtain-speed", "title": "Curtain Speed", "description": "Select actual CSS duration for the reversible stage curtain preview."},
 {"slug": "stage-costume-colour", "tag": "stage-costume-colour", "title": "Costume Colour", "description": "Native hex colour sets actual costume fabric and swatch."},
 {"slug": "stage-cue-contrast", "tag": "stage-cue-contrast", "title": "Cue Contrast", "description": "Actual relative luminance computes the text/background contrast ratio."},
-{"slug": "stage-followspot-angle", "tag": "stage-followspot-angle", "title": "Followspot Angle", "description": "Native selected degree rotates the illustrated lamp and actual beam."}
+{"slug": "stage-followspot-angle", "tag": "stage-followspot-angle", "title": "Followspot Angle", "description": "Native selected degree rotates the illustrated lamp and actual beam."},
+{"slug": "stage-prop-pair", "tag": "stage-prop-pair", "title": "Prop Pair Selector", "description": "Select two unique prop IDs; choosing an occupied prop atomically swaps them."},
+{"slug": "stage-scrim-opacity", "tag": "stage-scrim-opacity", "title": "Curtain Scrim Opacity", "description": "Actual gauze opacity reveals a single underlying illustrated stage view."},
+{"slug": "stage-reminder-choice", "tag": "stage-reminder-choice", "title": "Matinee Reminder Choice", "description": "Real local preference for a reminder lead time; does not schedule notifications."}
 ];
