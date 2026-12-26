@@ -46,3 +46,6 @@ Umbrella: `npm install @brajesh31-dev/velvet-stage-controls`.
 | Dress Rating | `npm install @brajesh31-dev/stage-dress-rating` | `<stage-dress-rating>` |
 | Seating Capacity | `npm install @brajesh31-dev/stage-seating-capacity` | `<stage-seating-capacity>` |
 | Matinee Time | `npm install @brajesh31-dev/stage-matinee-time` | `<stage-matinee-time>` |
+| Cue JSON Validator | `npm install @brajesh31-dev/stage-cue-validator` | `<stage-cue-validator>` |
+| Programme Accordion | `npm install @brajesh31-dev/stage-programme-accordion` | `<stage-programme-accordion>` |
+| Prop Inventory Filter | `npm install @brajesh31-dev/stage-prop-filter` | `<stage-prop-filter>` |
