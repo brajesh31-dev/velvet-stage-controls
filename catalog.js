@@ -66,7 +66,9 @@ export const ITEMS=[
 {"slug": "stage-programme-image", "tag": "stage-programme-image", "title": "Programme File Preview", "description": "Select a genuine local image and display it using a revocable object URL, no upload."},
 {"slug": "stage-curtain-stop", "tag": "stage-curtain-stop", "title": "Curtain Stop Position", "description": "Native closed, half-open and open choices drive reversible curtain positions."},
 {"slug": "stage-cast-initials", "tag": "stage-cast-initials", "title": "Cast Initials", "description": "Real typed name on a call card and a computed plain-text monogram."},
-{"slug": "stage-prop-transfer", "tag": "stage-prop-transfer", "title": "Prop Transfer", "description": "Move actual named props between storage and stage; conserved inventory."},
+{"slug": "stage-prop-transfer", "tag": "stage-prop-transfer", "version": 2, "title": "Prop Transfer", "description": "Move actual named props between storage and stage; conserved inventory."},
 {"slug": "stage-cue-csv", "tag": "stage-cue-csv", "title": "Cue CSV Import", "description": "Validate real local CSV with quoted names and unique cue IDs; no upload."},
-{"slug": "stage-review", "tag": "stage-review", "title": "Stage Review", "description": "Review actual local cue and intensity; editing invalidates the snapshot."}
+{"slug": "stage-review", "tag": "stage-review", "title": "Stage Review", "description": "Review actual local cue and intensity; editing invalidates the snapshot."},
+{"slug": "stage-ticket-print", "tag": "stage-ticket-print", "title": "Ticket Print Preview", "description": "Choose actual screen or ink-friendly local print layout; no print sent automatically."},
+{"slug": "stage-final-bow", "tag": "stage-final-bow", "title": "Final Bow", "description": "Review and confirm a genuine local act/count snapshot; edit or undo retracts the bow and curtain."}
 ];
