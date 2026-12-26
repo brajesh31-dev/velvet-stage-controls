@@ -13,3 +13,6 @@ Umbrella: `npm install @brajesh31-dev/velvet-stage-controls`.
 | Curtain Switch | `npm install @brajesh31-dev/stage-curtain-switch` | `<stage-curtain-switch>` |
 | Spotlight Range | `npm install @brajesh31-dev/stage-spotlight-range` | `<stage-spotlight-range>` |
 | Ticket Punch | `npm install @brajesh31-dev/stage-ticket-punch` | `<stage-ticket-punch>` |
+| Fly Rope | `npm install @brajesh31-dev/stage-fly-rope` | `<stage-fly-rope>` |
+| Cue Segments | `npm install @brajesh31-dev/stage-cue-segments` | `<stage-cue-segments>` |
+| Footlight Bank | `npm install @brajesh31-dev/stage-footlight-bank` | `<stage-footlight-bank>` |
