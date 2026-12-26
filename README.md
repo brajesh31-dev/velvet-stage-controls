@@ -81,8 +81,36 @@
 | 70 | [Ticket Print Preview](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-ticket-print) | Choose actual screen or ink-friendly local print layout; no print sent automatically. |
 | 71 | [Final Bow](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-final-bow) | Review and confirm a genuine local act/count snapshot; edit or undo retracts the bow and curtain. |
 
-## Use
-Download one module from its standalone demo, load it with `type="module"` and embed its custom element in a form. No build tools or external runtime assets.
+## Quick start
+Save the [Curtain Switch module](controls/stage-curtain-switch.js) locally.
+
+```html
+<script type="module" src="./stage-curtain-switch.js"></script>
+<form>
+  <stage-curtain-switch name="raised"></stage-curtain-switch>
+</form>
+```
+The native switch moves the actual velvet drapes and serializes a true/false string. Reset restores the original state. No external fonts, images, libraries or recordings.
+
+## Install from GitHub Packages
+
+After the version is published and verified, point your scope to GitHub Packages:
+
+```sh
+npm config set @brajesh31-dev:registry https://npm.pkg.github.com
+npm install @brajesh31-dev/stage-curtain-switch
+# or the full kit
+npm install @brajesh31-dev/velvet-stage-controls
+```
+Use an individual package or its equivalent umbrella subpath:
+
+```js
+import "@brajesh31-dev/stage-curtain-switch";
+// alternatively:
+import "@brajesh31-dev/velvet-stage-controls/stage-curtain-switch";
+```
+
+All 71 component names and commands are documented in [COMMANDS.md](docs/COMMANDS.md). See [API](docs/API.md), [choreography](docs/CHOREOGRAPHY.md), [accessibility](docs/ACCESSIBILITY.md), [architecture](docs/ARCHITECTURE.md), [test coverage](docs/TESTING.md) and [release procedure](docs/RELEASE.md). Local demos simulate interface state only; no venue, equipment, notification, reservation or payment is contacted.
 
 ## Development
 `npm run check` validates standalone modules and exports. The six browser groups exercise native interactions, form data, reset, responsiveness and reduced motion. The release is complete only after the live gallery and registry versions are verified.
