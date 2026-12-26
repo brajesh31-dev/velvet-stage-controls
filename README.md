@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/velvet-stage-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-45 of 71 planned controls. This number describes the source catalog, not release status.
+48 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -54,6 +54,9 @@
 | 43 | [Stage Spacing](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-spacing) | Actual CSS spacing between three slotted stage marks. |
 | 44 | [Cue Interval](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-cue-interval) | Constrained start and end controls establish an exact local timing interval. |
 | 45 | [Curtain Speed](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-curtain-speed) | Select actual CSS duration for the reversible stage curtain preview. |
+| 46 | [Costume Colour](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-costume-colour) | Native hex colour sets actual costume fabric and swatch. |
+| 47 | [Cue Contrast](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-cue-contrast) | Actual relative luminance computes the text/background contrast ratio. |
+| 48 | [Followspot Angle](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-followspot-angle) | Native selected degree rotates the illustrated lamp and actual beam. |
 
 ## Use
 Download one module from its standalone demo, load it with `type="module"` and embed its custom element in a form. No build tools or external runtime assets.
