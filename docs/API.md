@@ -54,3 +54,6 @@ Each exposes form value through ElementInternals, native input interaction and r
 - Cue Stopwatch: real elapsed milliseconds, running and laps getters, start/pause/reset, latest ten local laps.
 - Wardrobe Size: XS/S/M/L/XL, defaults M; illustrated size selection only, not garment measurement.
 - Dressing Room Privacy: local boolean preference, no real lock or security enforcement.
+- Cue Priority: low/normal/high, defaults normal, native radio semantics.
+- Stage Checklist: ordered completed prefix, string count 0–4, completed getter.
+- Prop Quantity: integer 0–8, defaults 3, bound input and stepper.
