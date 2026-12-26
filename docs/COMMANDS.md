@@ -25,3 +25,6 @@ Umbrella: `npm install @brajesh31-dev/velvet-stage-controls`.
 | Act Timeline Scrubber | `npm install @brajesh31-dev/stage-act-scrubber` | `<stage-act-scrubber>` |
 | Gel Colour Wheel | `npm install @brajesh31-dev/stage-gel-wheel` | `<stage-gel-wheel>` |
 | Cue Undo | `npm install @brajesh31-dev/stage-cue-undo` | `<stage-cue-undo>` |
+| Chandelier Dimmer | `npm install @brajesh31-dev/stage-chandelier-dimmer` | `<stage-chandelier-dimmer>` |
+| Seat Zone Selector | `npm install @brajesh31-dev/stage-seat-zone` | `<stage-seat-zone>` |
+| Ticket Quantity Split | `npm install @brajesh31-dev/stage-ticket-split` | `<stage-ticket-split>` |
