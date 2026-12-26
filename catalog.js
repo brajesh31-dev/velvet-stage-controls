@@ -59,5 +59,8 @@ export const ITEMS=[
 {"slug": "stage-prop-quantity", "tag": "stage-prop-quantity", "title": "Prop Quantity", "description": "Bounded native inventory quantity raises the exact number of local prop labels."},
 {"slug": "stage-seat-price", "tag": "stage-seat-price", "title": "Seat Price Calculator", "description": "Real integer-cent sample total using native tier and quantity controls."},
 {"slug": "stage-cue-allocation", "tag": "stage-cue-allocation", "title": "Cue Allocation", "description": "Conserves twelve minutes as allocations to two rehearsal blocks."},
-{"slug": "stage-programme-breadcrumb", "tag": "stage-programme-breadcrumb", "title": "Programme Breadcrumb", "description": "Actual local ancestry selection with reversible next level and form route."}
+{"slug": "stage-programme-breadcrumb", "tag": "stage-programme-breadcrumb", "title": "Programme Breadcrumb", "description": "Actual local ancestry selection with reversible next level and form route."},
+{"slug": "stage-theatre-link", "tag": "stage-theatre-link", "title": "Theatre Link", "description": "Validates a genuine HTTPS programme link, previews its host without opening."},
+{"slug": "stage-seat-review", "tag": "stage-seat-review", "title": "Seat Reservation Review", "description": "Review real local seat zone and quantity; edits invalidate the snapshot, no reservation is transmitted."},
+{"slug": "stage-note", "tag": "stage-note", "title": "Stage Note", "description": "Live plain-text note on parchment with exact lines and character count."}
 ];
