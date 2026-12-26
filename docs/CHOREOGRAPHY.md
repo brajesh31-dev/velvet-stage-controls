@@ -1,0 +1,2 @@
+# Choreography
+The mechanism is the control, never a static decorative background. Curtain Switch parts its separately scalloped silk drapes and brings up the actual stage in 720ms; reverse moves the same pieces. Spotlight Range moves linked barn doors and scales the emitted beam with the native value; no invented sensor values. Ticket Punch lowers its pivoted brass press, exposes a punched mark, and restores the pristine ticket on uncheck. Reduced motion changes timing, not state.
