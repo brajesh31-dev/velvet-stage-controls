@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/velvet-stage-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-12 of 71 planned controls. This number describes the source catalog, not release status.
+15 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -21,6 +21,9 @@
 | 10 | [Spotlight Focus Dial](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-focus-dial) | A native focus percentage rotates the brass dial and changes real optical blur. |
 | 11 | [Stage Call Hold](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-call-hold) | Hold the plunger for 750ms then release to commit one real local cue count. |
 | 12 | [Programme Tabs](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-programme-tabs) | Accessible tabs select real slotted programme sections with sliding brass marker. |
+| 13 | [Act Timeline Scrubber](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-act-scrubber) | Scrub exact seconds on the local timeline; the corresponding illustrated act renders. |
+| 14 | [Gel Colour Wheel](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-gel-wheel) | Selectable original stage filters rotate into the spotlight and change the actual beam colour. |
+| 15 | [Cue Undo](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-cue-undo) | Move backward and forward through genuine local cue history and exact cue IDs. |
 
 ## Use
 Download one module from its standalone demo, load it with `type="module"` and embed its custom element in a form. No build tools or external runtime assets.
