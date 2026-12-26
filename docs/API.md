@@ -66,3 +66,6 @@ Each exposes form value through ElementInternals, native input interaction and r
 - Programme File Preview: local File selection, 20 MiB cap, png/jpeg/webp/gif image types, loaded getter, object URL revoked on clear/disconnect.
 - Curtain Stop Position: closed/half/open, percentage getter 0/50/100, local display only.
 - Cast Initials: plain-text name max 80 characters, initials getter takes first two words.
+- Prop Transfer: JSON storage/stage arrays partition four unique fixed IDs, no duplicated or lost props.
+- Cue CSV Import: exact cue,second header and 1–100 records, quoted fields supported, duplicate names or noninteger/out-of-range seconds invalid; no network.
+- Stage Review: cue/intensity/reviewed snapshot, edit invalidates local review.
