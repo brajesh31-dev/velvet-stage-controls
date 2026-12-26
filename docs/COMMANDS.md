@@ -76,3 +76,6 @@ Umbrella: `npm install @brajesh31-dev/velvet-stage-controls`.
 | Programme File Preview | `npm install @brajesh31-dev/stage-programme-image` | `<stage-programme-image>` |
 | Curtain Stop Position | `npm install @brajesh31-dev/stage-curtain-stop` | `<stage-curtain-stop>` |
 | Cast Initials | `npm install @brajesh31-dev/stage-cast-initials` | `<stage-cast-initials>` |
+| Prop Transfer | `npm install @brajesh31-dev/stage-prop-transfer` | `<stage-prop-transfer>` |
+| Cue CSV Import | `npm install @brajesh31-dev/stage-cue-csv` | `<stage-cue-csv>` |
+| Stage Review | `npm install @brajesh31-dev/stage-review` | `<stage-review>` |
