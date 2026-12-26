@@ -1,0 +1,15 @@
+# Individual install commands
+
+These are package names for the planned GitHub Packages release, not proof that registry entries are published. For direct source use, download the JS file from the gallery. Set the scoped GitHub Packages registry in your own npm configuration; do not commit credentials.
+
+```ini
+@brajesh31-dev:registry=https://npm.pkg.github.com
+```
+
+Umbrella: `npm install @brajesh31-dev/velvet-stage-controls`.
+
+| Control | Short installation command | Custom element |
+|---|---|---|
+| Curtain Switch | `npm install @brajesh31-dev/stage-curtain-switch` | `<stage-curtain-switch>` |
+| Spotlight Range | `npm install @brajesh31-dev/stage-spotlight-range` | `<stage-spotlight-range>` |
+| Ticket Punch | `npm install @brajesh31-dev/stage-ticket-punch` | `<stage-ticket-punch>` |
