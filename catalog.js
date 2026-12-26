@@ -32,5 +32,8 @@ export const ITEMS=[
 {"slug": "stage-rehearsal-progress", "tag": "stage-rehearsal-progress", "title": "Rehearsal Progress", "description": "Actual supplied percentage is represented by native progress and a bank of cue lights."},
 {"slug": "stage-scene-compare", "tag": "stage-scene-compare", "title": "Scene Compare", "description": "Native range clips original day and night scenery with one movable split."},
 {"slug": "stage-ticket-draft", "tag": "stage-ticket-draft", "title": "Ticket Draft", "description": "Separate draft ticket inscription from the committed label; apply or discard."},
-{"slug": "stage-cast-group", "tag": "stage-cast-group", "title": "Cast Group Select", "description": "Independent stage group selection with genuine tri-state select-all."}
+{"slug": "stage-cast-group", "tag": "stage-cast-group", "title": "Cast Group Select", "description": "Independent stage group selection with genuine tri-state select-all."},
+{"slug": "stage-dress-rating", "tag": "stage-dress-rating", "title": "Dress Rating", "description": "Exact native 1\u20135 rating raises individual theatre rosettes."},
+{"slug": "stage-seating-capacity", "tag": "stage-seating-capacity", "title": "Seating Capacity", "description": "Eight distinct seat selectors enforce a maximum of five real selections."},
+{"slug": "stage-matinee-time", "tag": "stage-matinee-time", "title": "Matinee Time", "description": "Native HH:MM selection drives actual analog clock hand positions."}
 ];
