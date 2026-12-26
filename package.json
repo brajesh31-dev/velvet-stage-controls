@@ -12,6 +12,7 @@
   "exports": {
     "./stage-act-scrubber": "./controls/stage-act-scrubber.js",
     "./stage-call-hold": "./controls/stage-call-hold.js",
+    "./stage-cast-sort": "./controls/stage-cast-sort.js",
     "./stage-chandelier-dimmer": "./controls/stage-chandelier-dimmer.js",
     "./stage-cue-segments": "./controls/stage-cue-segments.js",
     "./stage-cue-undo": "./controls/stage-cue-undo.js",
@@ -23,6 +24,8 @@
     "./stage-footlight-bank": "./controls/stage-footlight-bank.js",
     "./stage-gel-wheel": "./controls/stage-gel-wheel.js",
     "./stage-intermission-timer": "./controls/stage-intermission-timer.js",
+    "./stage-mark-alignment": "./controls/stage-mark-alignment.js",
+    "./stage-matinee-date": "./controls/stage-matinee-date.js",
     "./stage-programme-bookmark": "./controls/stage-programme-bookmark.js",
     "./stage-programme-search": "./controls/stage-programme-search.js",
     "./stage-programme-tabs": "./controls/stage-programme-tabs.js",
