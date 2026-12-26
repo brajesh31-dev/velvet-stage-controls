@@ -51,3 +51,6 @@ Each exposes form value through ElementInternals, native input interaction and r
 - Prop Pair: JSON array of two distinct IDs lantern/fan/crown/mirror, atomic swap on duplicate choice.
 - Curtain Scrim Opacity: integer 0–100, defaults 60; real illustrated gauze opacity.
 - Matinee Reminder Choice: off/5/15/30, defaults 15; minutes getter, local preference only.
+- Cue Stopwatch: real elapsed milliseconds, running and laps getters, start/pause/reset, latest ten local laps.
+- Wardrobe Size: XS/S/M/L/XL, defaults M; illustrated size selection only, not garment measurement.
+- Dressing Room Privacy: local boolean preference, no real lock or security enforcement.
