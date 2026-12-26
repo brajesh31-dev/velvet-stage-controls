@@ -18,3 +18,6 @@ Each exposes form value through ElementInternals, native input interaction and r
 - Chandelier Dimmer: integer brightness 0–100, defaults 65, actual candle glow opacity.
 - Seat Zone: stalls/circle/balcony; defaults stalls; native radio semantics.
 - Ticket Split: JSON adult/child nonnegative integer quantities sum to 8; default 4/4.
+- Intermission Timer: integer 1–600 seconds, defaults 60; remaining and running getters, completion event.
+- Programme Search: query up to 80 chars, records and filtered getters, setter for local string records.
+- Fly Lock Confirm: boolean locked and string true/false, local interaction only.
