@@ -22,6 +22,7 @@
     "./stage-cue-validator": "./controls/stage-cue-validator.js",
     "./stage-curtain-switch": "./controls/stage-curtain-switch.js",
     "./stage-door-disclosure": "./controls/stage-door-disclosure.js",
+    "./stage-door-notice": "./controls/stage-door-notice.js",
     "./stage-dress-rating": "./controls/stage-dress-rating.js",
     "./stage-fly-lock": "./controls/stage-fly-lock.js",
     "./stage-fly-rope": "./controls/stage-fly-rope.js",
@@ -36,6 +37,7 @@
     "./stage-programme-accordion": "./controls/stage-programme-accordion.js",
     "./stage-programme-bookmark": "./controls/stage-programme-bookmark.js",
     "./stage-programme-copy": "./controls/stage-programme-copy.js",
+    "./stage-programme-page": "./controls/stage-programme-page.js",
     "./stage-programme-search": "./controls/stage-programme-search.js",
     "./stage-programme-tabs": "./controls/stage-programme-tabs.js",
     "./stage-prop-file": "./controls/stage-prop-file.js",
@@ -48,7 +50,8 @@
     "./stage-spotlight-range": "./controls/stage-spotlight-range.js",
     "./stage-ticket-draft": "./controls/stage-ticket-draft.js",
     "./stage-ticket-punch": "./controls/stage-ticket-punch.js",
-    "./stage-ticket-split": "./controls/stage-ticket-split.js"
+    "./stage-ticket-split": "./controls/stage-ticket-split.js",
+    "./stage-volume-fader": "./controls/stage-volume-fader.js"
   },
   "files": [
     "controls",
