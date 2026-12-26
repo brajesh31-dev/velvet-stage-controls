@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/velvet-stage-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-51 of 71 planned controls. This number describes the source catalog, not release status.
+54 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -60,6 +60,9 @@
 | 49 | [Prop Pair Selector](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-prop-pair) | Select two unique prop IDs; choosing an occupied prop atomically swaps them. |
 | 50 | [Curtain Scrim Opacity](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-scrim-opacity) | Actual gauze opacity reveals a single underlying illustrated stage view. |
 | 51 | [Matinee Reminder Choice](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-reminder-choice) | Real local preference for a reminder lead time; does not schedule notifications. |
+| 52 | [Cue Stopwatch](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-cue-stopwatch) | Real monotonic elapsed milliseconds, start/pause, local lap snapshots, reset. |
+| 53 | [Wardrobe Size](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-wardrobe-size) | Native size choice changes the illustrative costume width and measuring tape. |
+| 54 | [Dressing Room Privacy](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-dressing-privacy) | Native local privacy preference moves a door bolt; no real lock or access control. |
 
 ## Use
 Download one module from its standalone demo, load it with `type="module"` and embed its custom element in a form. No build tools or external runtime assets.
