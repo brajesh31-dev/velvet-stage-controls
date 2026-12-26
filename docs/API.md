@@ -36,3 +36,6 @@ Each exposes form value through ElementInternals, native input interaction and r
 - Dress Rating: native integer 1–5, defaults 3, exact selected count.
 - Seating Capacity: sorted unique seat indices 0–7, maximum five selections; defaults [0,1].
 - Matinee Time: native HH:MM or empty, minutes getter; defaults 14:30.
+- Cue JSON Validator: 1–100 unique named cue objects, integer second 0–86400, valid/error/records getters and actual validity.
+- Programme Accordion: empty/synopsis/cast/credits; actual slotted panel disclosure, one open at a time.
+- Prop Inventory Filter: all/lighting/costume/scenery; records setter and filtered getter.
