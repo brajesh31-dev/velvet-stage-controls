@@ -57,3 +57,6 @@ Each exposes form value through ElementInternals, native input interaction and r
 - Cue Priority: low/normal/high, defaults normal, native radio semantics.
 - Stage Checklist: ordered completed prefix, string count 0–4, completed getter.
 - Prop Quantity: integer 0–8, defaults 3, bound input and stepper.
+- Seat Price: genuine sample cents total using stalls/circle/balcony and quantity 1–10; no booking, payment or live price.
+- Cue Allocation: exact conserved JSON {lighting,blocking} integers sum to 12.
+- Programme Breadcrumb: actual local slash-separated path with bounded depth.
