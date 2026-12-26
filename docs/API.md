@@ -6,3 +6,6 @@ Each exposes form value through ElementInternals, native input interaction and r
 - Fly Rope: native integer 0–100, defaults 25; scenery and counterweight move in opposite directions.
 - Cue Segments: one of standby, ready, go, defaults standby; radio keyboard semantics.
 - Footlight Bank: exact three-character string of 0/1 flags, defaults 000; lights getter returns active names.
+- Stage Door Disclosure: open boolean; value string true/false, defaults closed; slot for actual details.
+- Seat Row Stepper: integer count 0–6, defaults 2; input and native +/- buttons.
+- Programme Bookmark: boolean checked, string true/false, defaults unbookmarked.
