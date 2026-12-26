@@ -5,13 +5,16 @@
 [Live gallery](https://brajesh31-dev.github.io/velvet-stage-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-3 of 71 planned controls. This number describes the source catalog, not release status.
+6 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
 | 1 | [Curtain Switch](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-curtain-switch) | Native on/off switch moves real illustrated velvet drapes to reveal or conceal the stage. |
 | 2 | [Spotlight Range](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-spotlight-range) | Native aperture percentage animates paired barn doors and the actual beam width. |
 | 3 | [Ticket Punch](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-ticket-punch) | Mark and unmark admission with a real checkbox that strikes and removes its ticket punch. |
+| 4 | [Fly Rope](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-fly-rope) | Native height range lifts scenery and lowers its opposing counterweight. |
+| 5 | [Cue Segments](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-cue-segments) | Select the exact standby, ready or go cue with a moving brass cue token. |
+| 6 | [Footlight Bank](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-footlight-bank) | Three independent native checkboxes light individual stage beams and submit a three-bit state. |
 
 ## Use
 Download one module from its standalone demo, load it with `type="module"` and embed its custom element in a form. No build tools or external runtime assets.
