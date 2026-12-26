@@ -49,3 +49,6 @@ Umbrella: `npm install @brajesh31-dev/velvet-stage-controls`.
 | Cue JSON Validator | `npm install @brajesh31-dev/stage-cue-validator` | `<stage-cue-validator>` |
 | Programme Accordion | `npm install @brajesh31-dev/stage-programme-accordion` | `<stage-programme-accordion>` |
 | Prop Inventory Filter | `npm install @brajesh31-dev/stage-prop-filter` | `<stage-prop-filter>` |
+| Programme Pagination | `npm install @brajesh31-dev/stage-programme-page` | `<stage-programme-page>` |
+| Stage Volume | `npm install @brajesh31-dev/stage-volume-fader` | `<stage-volume-fader>` |
+| Door Notice | `npm install @brajesh31-dev/stage-door-notice` | `<stage-door-notice>` |
