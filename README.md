@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/velvet-stage-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-54 of 71 planned controls. This number describes the source catalog, not release status.
+57 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -63,6 +63,9 @@
 | 52 | [Cue Stopwatch](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-cue-stopwatch) | Real monotonic elapsed milliseconds, start/pause, local lap snapshots, reset. |
 | 53 | [Wardrobe Size](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-wardrobe-size) | Native size choice changes the illustrative costume width and measuring tape. |
 | 54 | [Dressing Room Privacy](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-dressing-privacy) | Native local privacy preference moves a door bolt; no real lock or access control. |
+| 55 | [Cue Priority](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-cue-priority) | Native low, normal and high priority choices raise the actual illustrated call flag. |
+| 56 | [Stage Checklist](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-checklist) | Real ordered checklist prevents dependent completion and clears downstream states when reversed. |
+| 57 | [Prop Quantity](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-prop-quantity) | Bounded native inventory quantity raises the exact number of local prop labels. |
 
 ## Use
 Download one module from its standalone demo, load it with `type="module"` and embed its custom element in a form. No build tools or external runtime assets.
