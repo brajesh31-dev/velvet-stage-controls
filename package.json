@@ -12,8 +12,11 @@
   "exports": {
     "./stage-cue-segments": "./controls/stage-cue-segments.js",
     "./stage-curtain-switch": "./controls/stage-curtain-switch.js",
+    "./stage-door-disclosure": "./controls/stage-door-disclosure.js",
     "./stage-fly-rope": "./controls/stage-fly-rope.js",
     "./stage-footlight-bank": "./controls/stage-footlight-bank.js",
+    "./stage-programme-bookmark": "./controls/stage-programme-bookmark.js",
+    "./stage-seat-stepper": "./controls/stage-seat-stepper.js",
     "./stage-spotlight-range": "./controls/stage-spotlight-range.js",
     "./stage-ticket-punch": "./controls/stage-ticket-punch.js"
   },
