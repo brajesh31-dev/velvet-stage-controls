@@ -69,3 +69,5 @@ Each exposes form value through ElementInternals, native input interaction and r
 - Prop Transfer: JSON storage/stage arrays partition four unique fixed IDs, no duplicated or lost props.
 - Cue CSV Import: exact cue,second header and 1–100 records, quoted fields supported, duplicate names or noninteger/out-of-range seconds invalid; no network.
 - Stage Review: cue/intensity/reviewed snapshot, edit invalidates local review.
+- Ticket Print Preview: screen/print, defaults screen; actual CSS preview and print style, supplied label property.
+- Final Bow: JSON act (finale/encore/matinee), count 1–12, stage draft/reviewed/confirmed; edit and undo invalidate. stage-confirm event contains actual reviewed act/count; all local.
