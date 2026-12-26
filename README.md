@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/velvet-stage-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-36 of 71 planned controls. This number describes the source catalog, not release status.
+39 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -45,6 +45,9 @@
 | 34 | [Dress Rating](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-dress-rating) | Exact native 1–5 rating raises individual theatre rosettes. |
 | 35 | [Seating Capacity](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-seating-capacity) | Eight distinct seat selectors enforce a maximum of five real selections. |
 | 36 | [Matinee Time](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-matinee-time) | Native HH:MM selection drives actual analog clock hand positions. |
+| 37 | [Cue JSON Validator](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-cue-validator) | Validates real structured cue records with unique names and integer seconds. |
+| 38 | [Programme Accordion](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-programme-accordion) | Native accessible disclosure of three actual slotted sections; Escape closes. |
+| 39 | [Prop Inventory Filter](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-prop-filter) | Actual local props filtered by category; exact results and form value. |
 
 ## Use
 Download one module from its standalone demo, load it with `type="module"` and embed its custom element in a form. No build tools or external runtime assets.
