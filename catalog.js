@@ -56,5 +56,8 @@ export const ITEMS=[
 {"slug": "stage-dressing-privacy", "tag": "stage-dressing-privacy", "title": "Dressing Room Privacy", "description": "Native local privacy preference moves a door bolt; no real lock or access control."},
 {"slug": "stage-cue-priority", "tag": "stage-cue-priority", "title": "Cue Priority", "description": "Native low, normal and high priority choices raise the actual illustrated call flag."},
 {"slug": "stage-checklist", "tag": "stage-checklist", "title": "Stage Checklist", "description": "Real ordered checklist prevents dependent completion and clears downstream states when reversed."},
-{"slug": "stage-prop-quantity", "tag": "stage-prop-quantity", "title": "Prop Quantity", "description": "Bounded native inventory quantity raises the exact number of local prop labels."}
+{"slug": "stage-prop-quantity", "tag": "stage-prop-quantity", "title": "Prop Quantity", "description": "Bounded native inventory quantity raises the exact number of local prop labels."},
+{"slug": "stage-seat-price", "tag": "stage-seat-price", "title": "Seat Price Calculator", "description": "Real integer-cent sample total using native tier and quantity controls."},
+{"slug": "stage-cue-allocation", "tag": "stage-cue-allocation", "title": "Cue Allocation", "description": "Conserves twelve minutes as allocations to two rehearsal blocks."},
+{"slug": "stage-programme-breadcrumb", "tag": "stage-programme-breadcrumb", "title": "Programme Breadcrumb", "description": "Actual local ancestry selection with reversible next level and form route."}
 ];
