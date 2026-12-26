@@ -45,3 +45,6 @@ Each exposes form value through ElementInternals, native input interaction and r
 - Stage Spacing: exact 0–36 CSS px gap, defaults 12, three named slots.
 - Cue Interval: JSON {start,end} integers 0–100, lower never exceeds upper.
 - Curtain Speed: selected 100–1200 ms in 100 ms steps, default 600, separate preview state.
+- Costume Colour: native six-digit hex string, default #8a4d70.
+- Cue Contrast: JSON foreground/background hex and exact WCAG ratio getter, applies actual colours.
+- Followspot Angle: selected integer -45 to 45 degrees, default zero, illustrated lamp only.
