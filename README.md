@@ -1,2 +1,22 @@
-# velvet-stage-controls
-A library of original theatre-inspired UI controls: curtains, spotlight shutters, fly ropes and stage cues respond to real form state. Single-file web components, zero runtime dependencies.
+# Velvet Stage Controls
+
+**Every interaction takes the stage.** Original theatre-inspired mechanisms in plum velvet, warm ivory and brass. Single-file form-associated custom elements with native state, reversible motion and no runtime dependencies.
+
+[Live gallery](https://brajesh31-dev.github.io/velvet-stage-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
+
+## Catalog
+3 of 71 planned controls. This number describes the source catalog, not release status.
+
+| No. | Control | Function |
+|---:|---|---|
+| 1 | [Curtain Switch](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-curtain-switch) | Native on/off switch moves real illustrated velvet drapes to reveal or conceal the stage. |
+| 2 | [Spotlight Range](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-spotlight-range) | Native aperture percentage animates paired barn doors and the actual beam width. |
+| 3 | [Ticket Punch](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-ticket-punch) | Mark and unmark admission with a real checkbox that strikes and removes its ticket punch. |
+
+## Use
+Download one module from its standalone demo, load it with `type="module"` and embed its custom element in a form. No build tools or external runtime assets.
+
+## Development
+`npm run check` validates standalone modules and exports. The six browser groups exercise native interactions, form data, reset, responsiveness and reduced motion. The release is complete only after the live gallery and registry versions are verified.
+
+MIT · Brajesh Kumar
