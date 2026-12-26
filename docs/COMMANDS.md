@@ -58,3 +58,6 @@ Umbrella: `npm install @brajesh31-dev/velvet-stage-controls`.
 | Costume Colour | `npm install @brajesh31-dev/stage-costume-colour` | `<stage-costume-colour>` |
 | Cue Contrast | `npm install @brajesh31-dev/stage-cue-contrast` | `<stage-cue-contrast>` |
 | Followspot Angle | `npm install @brajesh31-dev/stage-followspot-angle` | `<stage-followspot-angle>` |
+| Prop Pair Selector | `npm install @brajesh31-dev/stage-prop-pair` | `<stage-prop-pair>` |
+| Curtain Scrim Opacity | `npm install @brajesh31-dev/stage-scrim-opacity` | `<stage-scrim-opacity>` |
+| Matinee Reminder Choice | `npm install @brajesh31-dev/stage-reminder-choice` | `<stage-reminder-choice>` |
