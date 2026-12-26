@@ -62,5 +62,8 @@ export const ITEMS=[
 {"slug": "stage-programme-breadcrumb", "tag": "stage-programme-breadcrumb", "title": "Programme Breadcrumb", "description": "Actual local ancestry selection with reversible next level and form route."},
 {"slug": "stage-theatre-link", "tag": "stage-theatre-link", "title": "Theatre Link", "description": "Validates a genuine HTTPS programme link, previews its host without opening."},
 {"slug": "stage-seat-review", "tag": "stage-seat-review", "title": "Seat Reservation Review", "description": "Review real local seat zone and quantity; edits invalidate the snapshot, no reservation is transmitted."},
-{"slug": "stage-note", "tag": "stage-note", "title": "Stage Note", "description": "Live plain-text note on parchment with exact lines and character count."}
+{"slug": "stage-note", "tag": "stage-note", "title": "Stage Note", "description": "Live plain-text note on parchment with exact lines and character count."},
+{"slug": "stage-programme-image", "tag": "stage-programme-image", "title": "Programme File Preview", "description": "Select a genuine local image and display it using a revocable object URL, no upload."},
+{"slug": "stage-curtain-stop", "tag": "stage-curtain-stop", "title": "Curtain Stop Position", "description": "Native closed, half-open and open choices drive reversible curtain positions."},
+{"slug": "stage-cast-initials", "tag": "stage-cast-initials", "title": "Cast Initials", "description": "Real typed name on a call card and a computed plain-text monogram."}
 ];
