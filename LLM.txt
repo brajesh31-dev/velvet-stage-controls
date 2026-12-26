@@ -1,0 +1,1 @@
+Velvet Stage Controls: original theatre mechanisms implemented as 71 planned independent self-contained form-associated ES modules. See controls/, catalog.js, docs/API.md and docs/CHOREOGRAPHY.md. No runtime dependencies, no external assets. MIT.
