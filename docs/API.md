@@ -42,3 +42,6 @@ Each exposes form value through ElementInternals, native input interaction and r
 - Programme Pagination: one-based bounded index, pages setter, current getter, defaults first.
 - Stage Volume: gain 0–100 plus muted boolean, effective getter preserves stored gain if muted. No audio playback or equipment connection.
 - Door Notice: local dismissed boolean and user supplied notice text, reversible restore.
+- Stage Spacing: exact 0–36 CSS px gap, defaults 12, three named slots.
+- Cue Interval: JSON {start,end} integers 0–100, lower never exceeds upper.
+- Curtain Speed: selected 100–1200 ms in 100 ms steps, default 600, separate preview state.
