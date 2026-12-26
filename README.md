@@ -5,7 +5,7 @@
 [Live gallery](https://brajesh31-dev.github.io/velvet-stage-controls/) · [Motion](docs/CHOREOGRAPHY.md) · [API](docs/API.md) · [Installation](docs/INSTALL.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Catalog
-69 of 71 planned controls. This number describes the source catalog, not release status.
+71 of 71 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -78,6 +78,8 @@
 | 67 | [Prop Transfer](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-prop-transfer) | Move actual named props between storage and stage; conserved inventory. |
 | 68 | [Cue CSV Import](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-cue-csv) | Validate real local CSV with quoted names and unique cue IDs; no upload. |
 | 69 | [Stage Review](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-review) | Review actual local cue and intensity; editing invalidates the snapshot. |
+| 70 | [Ticket Print Preview](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-ticket-print) | Choose actual screen or ink-friendly local print layout; no print sent automatically. |
+| 71 | [Final Bow](https://brajesh31-dev.github.io/velvet-stage-controls/demo.html?control=stage-final-bow) | Review and confirm a genuine local act/count snapshot; edit or undo retracts the bow and curtain. |
 
 ## Use
 Download one module from its standalone demo, load it with `type="module"` and embed its custom element in a form. No build tools or external runtime assets.
