@@ -34,3 +34,6 @@ Umbrella: `npm install @brajesh31-dev/velvet-stage-controls`.
 | Cast Bill Sort | `npm install @brajesh31-dev/stage-cast-sort` | `<stage-cast-sort>` |
 | Stage Mark Alignment | `npm install @brajesh31-dev/stage-mark-alignment` | `<stage-mark-alignment>` |
 | Matinee Date | `npm install @brajesh31-dev/stage-matinee-date` | `<stage-matinee-date>` |
+| Cue Tag Rack | `npm install @brajesh31-dev/stage-cue-tag-rack` | `<stage-cue-tag-rack>` |
+| Prop File Intake | `npm install @brajesh31-dev/stage-prop-file` | `<stage-prop-file>` |
+| Performance Export | `npm install @brajesh31-dev/stage-performance-export` | `<stage-performance-export>` |
