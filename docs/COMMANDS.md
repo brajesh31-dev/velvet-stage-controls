@@ -52,3 +52,6 @@ Umbrella: `npm install @brajesh31-dev/velvet-stage-controls`.
 | Programme Pagination | `npm install @brajesh31-dev/stage-programme-page` | `<stage-programme-page>` |
 | Stage Volume | `npm install @brajesh31-dev/stage-volume-fader` | `<stage-volume-fader>` |
 | Door Notice | `npm install @brajesh31-dev/stage-door-notice` | `<stage-door-notice>` |
+| Stage Spacing | `npm install @brajesh31-dev/stage-spacing` | `<stage-spacing>` |
+| Cue Interval | `npm install @brajesh31-dev/stage-cue-interval` | `<stage-cue-interval>` |
+| Curtain Speed | `npm install @brajesh31-dev/stage-curtain-speed` | `<stage-curtain-speed>` |
