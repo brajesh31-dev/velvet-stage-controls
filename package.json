@@ -20,6 +20,7 @@
     "./stage-cue-interval": "./controls/stage-cue-interval.js",
     "./stage-cue-reorder": "./controls/stage-cue-reorder.js",
     "./stage-cue-segments": "./controls/stage-cue-segments.js",
+    "./stage-cue-stopwatch": "./controls/stage-cue-stopwatch.js",
     "./stage-cue-tag-rack": "./controls/stage-cue-tag-rack.js",
     "./stage-cue-undo": "./controls/stage-cue-undo.js",
     "./stage-cue-validator": "./controls/stage-cue-validator.js",
@@ -28,6 +29,7 @@
     "./stage-door-disclosure": "./controls/stage-door-disclosure.js",
     "./stage-door-notice": "./controls/stage-door-notice.js",
     "./stage-dress-rating": "./controls/stage-dress-rating.js",
+    "./stage-dressing-privacy": "./controls/stage-dressing-privacy.js",
     "./stage-fly-lock": "./controls/stage-fly-lock.js",
     "./stage-fly-rope": "./controls/stage-fly-rope.js",
     "./stage-focus-dial": "./controls/stage-focus-dial.js",
@@ -60,7 +62,8 @@
     "./stage-ticket-draft": "./controls/stage-ticket-draft.js",
     "./stage-ticket-punch": "./controls/stage-ticket-punch.js",
     "./stage-ticket-split": "./controls/stage-ticket-split.js",
-    "./stage-volume-fader": "./controls/stage-volume-fader.js"
+    "./stage-volume-fader": "./controls/stage-volume-fader.js",
+    "./stage-wardrobe-size": "./controls/stage-wardrobe-size.js"
   },
   "files": [
     "controls",
