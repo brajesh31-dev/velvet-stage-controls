@@ -73,3 +73,6 @@ Umbrella: `npm install @brajesh31-dev/velvet-stage-controls`.
 | Theatre Link | `npm install @brajesh31-dev/stage-theatre-link` | `<stage-theatre-link>` |
 | Seat Reservation Review | `npm install @brajesh31-dev/stage-seat-review` | `<stage-seat-review>` |
 | Stage Note | `npm install @brajesh31-dev/stage-note` | `<stage-note>` |
+| Programme File Preview | `npm install @brajesh31-dev/stage-programme-image` | `<stage-programme-image>` |
+| Curtain Stop Position | `npm install @brajesh31-dev/stage-curtain-stop` | `<stage-curtain-stop>` |
+| Cast Initials | `npm install @brajesh31-dev/stage-cast-initials` | `<stage-cast-initials>` |
