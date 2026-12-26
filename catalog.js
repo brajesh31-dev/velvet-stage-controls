@@ -11,5 +11,8 @@ export const ITEMS=[
 {"slug": "stage-programme-bookmark", "tag": "stage-programme-bookmark", "title": "Programme Bookmark", "description": "Native bookmark threads or retracts a ribbon in an original illustrated programme."},
 {"slug": "stage-focus-dial", "tag": "stage-focus-dial", "title": "Spotlight Focus Dial", "description": "A native focus percentage rotates the brass dial and changes real optical blur."},
 {"slug": "stage-call-hold", "tag": "stage-call-hold", "title": "Stage Call Hold", "description": "Hold the plunger for 750ms then release to commit one real local cue count."},
-{"slug": "stage-programme-tabs", "tag": "stage-programme-tabs", "title": "Programme Tabs", "description": "Accessible tabs select real slotted programme sections with sliding brass marker."}
+{"slug": "stage-programme-tabs", "tag": "stage-programme-tabs", "title": "Programme Tabs", "description": "Accessible tabs select real slotted programme sections with sliding brass marker."},
+{"slug": "stage-act-scrubber", "tag": "stage-act-scrubber", "title": "Act Timeline Scrubber", "description": "Scrub exact seconds on the local timeline; the corresponding illustrated act renders."},
+{"slug": "stage-gel-wheel", "tag": "stage-gel-wheel", "title": "Gel Colour Wheel", "description": "Selectable original stage filters rotate into the spotlight and change the actual beam colour."},
+{"slug": "stage-cue-undo", "tag": "stage-cue-undo", "title": "Cue Undo", "description": "Move backward and forward through genuine local cue history and exact cue IDs."}
 ];
