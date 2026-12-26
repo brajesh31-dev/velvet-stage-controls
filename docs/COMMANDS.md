@@ -31,3 +31,6 @@ Umbrella: `npm install @brajesh31-dev/velvet-stage-controls`.
 | Intermission Timer | `npm install @brajesh31-dev/stage-intermission-timer` | `<stage-intermission-timer>` |
 | Programme Search | `npm install @brajesh31-dev/stage-programme-search` | `<stage-programme-search>` |
 | Fly Lock Confirm | `npm install @brajesh31-dev/stage-fly-lock` | `<stage-fly-lock>` |
+| Cast Bill Sort | `npm install @brajesh31-dev/stage-cast-sort` | `<stage-cast-sort>` |
+| Stage Mark Alignment | `npm install @brajesh31-dev/stage-mark-alignment` | `<stage-mark-alignment>` |
+| Matinee Date | `npm install @brajesh31-dev/stage-matinee-date` | `<stage-matinee-date>` |
