@@ -40,3 +40,6 @@ Umbrella: `npm install @brajesh31-dev/velvet-stage-controls`.
 | Stage Cue Reorder | `npm install @brajesh31-dev/stage-cue-reorder` | `<stage-cue-reorder>` |
 | Programme Copy | `npm install @brajesh31-dev/stage-programme-copy` | `<stage-programme-copy>` |
 | Rehearsal Progress | `npm install @brajesh31-dev/stage-rehearsal-progress` | `<stage-rehearsal-progress>` |
+| Scene Compare | `npm install @brajesh31-dev/stage-scene-compare` | `<stage-scene-compare>` |
+| Ticket Draft | `npm install @brajesh31-dev/stage-ticket-draft` | `<stage-ticket-draft>` |
+| Cast Group Select | `npm install @brajesh31-dev/stage-cast-group` | `<stage-cast-group>` |
