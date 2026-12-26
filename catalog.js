@@ -44,5 +44,8 @@ export const ITEMS=[
 {"slug": "stage-door-notice", "tag": "stage-door-notice", "title": "Door Notice", "description": "Dismiss or restore a genuine supplied local notice with retracting sign."},
 {"slug": "stage-spacing", "tag": "stage-spacing", "title": "Stage Spacing", "description": "Actual CSS spacing between three slotted stage marks."},
 {"slug": "stage-cue-interval", "tag": "stage-cue-interval", "title": "Cue Interval", "description": "Constrained start and end controls establish an exact local timing interval."},
-{"slug": "stage-curtain-speed", "tag": "stage-curtain-speed", "title": "Curtain Speed", "description": "Select actual CSS duration for the reversible stage curtain preview."}
+{"slug": "stage-curtain-speed", "tag": "stage-curtain-speed", "title": "Curtain Speed", "description": "Select actual CSS duration for the reversible stage curtain preview."},
+{"slug": "stage-costume-colour", "tag": "stage-costume-colour", "title": "Costume Colour", "description": "Native hex colour sets actual costume fabric and swatch."},
+{"slug": "stage-cue-contrast", "tag": "stage-cue-contrast", "title": "Cue Contrast", "description": "Actual relative luminance computes the text/background contrast ratio."},
+{"slug": "stage-followspot-angle", "tag": "stage-followspot-angle", "title": "Followspot Angle", "description": "Native selected degree rotates the illustrated lamp and actual beam."}
 ];
