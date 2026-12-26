@@ -35,5 +35,8 @@ export const ITEMS=[
 {"slug": "stage-cast-group", "tag": "stage-cast-group", "title": "Cast Group Select", "description": "Independent stage group selection with genuine tri-state select-all."},
 {"slug": "stage-dress-rating", "tag": "stage-dress-rating", "title": "Dress Rating", "description": "Exact native 1\u20135 rating raises individual theatre rosettes."},
 {"slug": "stage-seating-capacity", "tag": "stage-seating-capacity", "title": "Seating Capacity", "description": "Eight distinct seat selectors enforce a maximum of five real selections."},
-{"slug": "stage-matinee-time", "tag": "stage-matinee-time", "title": "Matinee Time", "description": "Native HH:MM selection drives actual analog clock hand positions."}
+{"slug": "stage-matinee-time", "tag": "stage-matinee-time", "title": "Matinee Time", "description": "Native HH:MM selection drives actual analog clock hand positions."},
+{"slug": "stage-cue-validator", "tag": "stage-cue-validator", "title": "Cue JSON Validator", "description": "Validates real structured cue records with unique names and integer seconds."},
+{"slug": "stage-programme-accordion", "tag": "stage-programme-accordion", "title": "Programme Accordion", "description": "Native accessible disclosure of three actual slotted sections; Escape closes."},
+{"slug": "stage-prop-filter", "tag": "stage-prop-filter", "title": "Prop Inventory Filter", "description": "Actual local props filtered by category; exact results and form value."}
 ];
