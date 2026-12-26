@@ -48,3 +48,6 @@ Each exposes form value through ElementInternals, native input interaction and r
 - Costume Colour: native six-digit hex string, default #8a4d70.
 - Cue Contrast: JSON foreground/background hex and exact WCAG ratio getter, applies actual colours.
 - Followspot Angle: selected integer -45 to 45 degrees, default zero, illustrated lamp only.
+- Prop Pair: JSON array of two distinct IDs lantern/fan/crown/mirror, atomic swap on duplicate choice.
+- Curtain Scrim Opacity: integer 0–100, defaults 60; real illustrated gauze opacity.
+- Matinee Reminder Choice: off/5/15/30, defaults 15; minutes getter, local preference only.
