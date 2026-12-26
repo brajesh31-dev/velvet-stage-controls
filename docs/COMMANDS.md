@@ -37,3 +37,6 @@ Umbrella: `npm install @brajesh31-dev/velvet-stage-controls`.
 | Cue Tag Rack | `npm install @brajesh31-dev/stage-cue-tag-rack` | `<stage-cue-tag-rack>` |
 | Prop File Intake | `npm install @brajesh31-dev/stage-prop-file` | `<stage-prop-file>` |
 | Performance Export | `npm install @brajesh31-dev/stage-performance-export` | `<stage-performance-export>` |
+| Stage Cue Reorder | `npm install @brajesh31-dev/stage-cue-reorder` | `<stage-cue-reorder>` |
+| Programme Copy | `npm install @brajesh31-dev/stage-programme-copy` | `<stage-programme-copy>` |
+| Rehearsal Progress | `npm install @brajesh31-dev/stage-rehearsal-progress` | `<stage-rehearsal-progress>` |
