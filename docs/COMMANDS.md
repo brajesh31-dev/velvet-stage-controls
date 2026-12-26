@@ -43,3 +43,6 @@ Umbrella: `npm install @brajesh31-dev/velvet-stage-controls`.
 | Scene Compare | `npm install @brajesh31-dev/stage-scene-compare` | `<stage-scene-compare>` |
 | Ticket Draft | `npm install @brajesh31-dev/stage-ticket-draft` | `<stage-ticket-draft>` |
 | Cast Group Select | `npm install @brajesh31-dev/stage-cast-group` | `<stage-cast-group>` |
+| Dress Rating | `npm install @brajesh31-dev/stage-dress-rating` | `<stage-dress-rating>` |
+| Seating Capacity | `npm install @brajesh31-dev/stage-seating-capacity` | `<stage-seating-capacity>` |
+| Matinee Time | `npm install @brajesh31-dev/stage-matinee-time` | `<stage-matinee-time>` |
